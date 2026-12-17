@@ -64,6 +64,7 @@ Not affiliated with, endorsed by or sponsored by LinkedIn.
 - [The same dataset on Kaggle](https://www.kaggle.com/datasets/fuatfc/linkedin-job-postings-2026-41-countries), ready for notebooks
 - [The same dataset on Hugging Face](https://huggingface.co/datasets/fuatfc/linkedin-job-postings-2026), for `datasets.load_dataset`
 - [linkfetch-sdk](https://github.com/ffucucuoglu/linkfetch-sdk): search live postings from TypeScript or Node.js
+- [linkfetch-sdk for Python](https://github.com/ffucucuoglu/linkfetch-python): the same from Python and pandas
 - [LinkedIn jobs dataset](https://linkfetch.io/linkedin-jobs-dataset?utm_source=github&utm_medium=dataset&utm_campaign=jobs-sample-2026-11): daily Parquet or CSV files, with descriptions
 - [LinkedIn job statistics by country](https://linkfetch.io/linkedin-job-statistics?utm_source=github&utm_medium=dataset&utm_campaign=jobs-sample-2026-11): updated monthly, free to read
 - [LinkedIn MCP server](https://linkfetch.io/mcp/claude?utm_source=github&utm_medium=dataset&utm_campaign=jobs-sample-2026-11): query the same jobs from Claude, Cursor or any AI agent
