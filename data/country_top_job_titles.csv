@@ -1,0 +1,508 @@
+month,country_code,country,rank,job_title,postings
+2026-11,US,United States,1,Customer Service Associate,8781
+2026-11,US,United States,2,Customer Service Representative,8198
+2026-11,US,United States,3,Pharmacy Technician,7820
+2026-11,US,United States,4,Line Cook,7567
+2026-11,US,United States,5,Registered Nurse,7471
+2026-11,US,United States,6,Server,7153
+2026-11,US,United States,7,Shift Manager,6673
+2026-11,US,United States,8,Dishwasher,6572
+2026-11,US,United States,9,Cook,6529
+2026-11,US,United States,10,Client Service Professional,6444
+2026-11,US,United States,11,Seasonal Support Driver,6371
+2026-11,US,United States,12,Project Manager,6244
+2026-11,DE,Germany,1,Pflegefachkraft (m/w/d),2289
+2026-11,DE,Germany,2,Ausbildung zum Verkäufer / Kaufmann im Einzelhandel zum 01.08.2027 (m/w/d),1284
+2026-11,DE,Germany,3,Quereinsteiger (m/w/d) Fahrkartenkontrolleur,1194
+2026-11,DE,Germany,4,Sicherheitsmitarbeiter / Security Guard (m/w/d) Köln,1181
+2026-11,DE,Germany,5,Sicherheitsmitarbeiter (m/w/d) Quereinsteiger,1138
+2026-11,DE,Germany,6,Dein Herz zählt – starte deine Zukunft in der Betreuung!,1010
+2026-11,DE,Germany,7,Nachtwache / Sicherheitsmitarbeiter (m/w/d) – Quereinsteiger willkommen!,987
+2026-11,DE,Germany,8,Verkäufer (m/w/d),985
+2026-11,DE,Germany,9,Pforten- / Empfangsmitarbeiter Security,875
+2026-11,DE,Germany,10,Kfz-Mechatroniker (m/w/d),860
+2026-11,DE,Germany,11,Sicherheitsmitarbeiter / Doorman (m/w/d) Quereinsteiger Willkommen!,828
+2026-11,DE,Germany,12,Koch (m/w/d),802
+2026-11,GB,United Kingdom,1,Cleaner,2581
+2026-11,GB,United Kingdom,2,Customer Assistant,1955
+2026-11,GB,United Kingdom,3,Business Development Manager,1091
+2026-11,GB,United Kingdom,4,Project Manager,1069
+2026-11,GB,United Kingdom,5,Chef,1020
+2026-11,GB,United Kingdom,6,Care Assistant,826
+2026-11,GB,United Kingdom,7,Catering Assistant,736
+2026-11,GB,United Kingdom,8,Support Worker,713
+2026-11,GB,United Kingdom,9,Kitchen Assistant,698
+2026-11,GB,United Kingdom,10,Assistant Manager,675
+2026-11,GB,United Kingdom,11,Family Practitioner/General Practitioner,670
+2026-11,GB,United Kingdom,12,Sales Executive,668
+2026-11,IN,India,1,Business Development Executive,2141
+2026-11,IN,India,2,Sales Executive,1779
+2026-11,IN,India,3,Custom Software Engineer,1690
+2026-11,IN,India,4,Business Development Manager,1430
+2026-11,IN,India,5,Sales Manager,1217
+2026-11,IN,India,6,Video Editor,1093
+2026-11,IN,India,7,Accountant,1004
+2026-11,IN,India,8,Graphic Designer,959
+2026-11,IN,India,9,Software Engineer,843
+2026-11,IN,India,10,Data Analyst Intern,776
+2026-11,IN,India,11,Data Engineer,773
+2026-11,IN,India,12,Digital Marketing Intern,745
+2026-11,FR,France,1,Gestionnaire de Paie en alternance F/H,1501
+2026-11,FR,France,2,Assistant Ressources Humaines en alternance F/H,1360
+2026-11,FR,France,3,Assistant de vie aux familles en Alternance H/F,1239
+2026-11,FR,France,4,Secrétaire Médical en alternance F/H,1227
+2026-11,FR,France,5,Auxiliaire de Crèche en alternance F/H,1048
+2026-11,FR,France,6,Conseiller commercial en alternance F/H,963
+2026-11,FR,France,7,Auxiliaire de vie (H/F),874
+2026-11,FR,France,8,Chef d’agence/Cheffe d’agence,852
+2026-11,FR,France,9,Responsable commercial rénovation de l'habitat,682
+2026-11,FR,France,10,Aide ménager / aide ménagère (H/F),678
+2026-11,FR,France,11,Responsable agence,609
+2026-11,FR,France,12,Business Developer BtoB,589
+2026-11,CA,Canada,1,Family Practitioner/General Practitioner,3088
+2026-11,CA,Canada,2,Store Associate,1438
+2026-11,CA,Canada,3,Associé,1309
+2026-11,CA,Canada,4,Registered Nurse,841
+2026-11,CA,Canada,5,Sales Associate,671
+2026-11,CA,Canada,6,Health Care Aide,667
+2026-11,CA,Canada,7,Licensed Practical Nurse,607
+2026-11,CA,Canada,8,Assistant Store Manager,582
+2026-11,CA,Canada,9,Project Manager,572
+2026-11,CA,Canada,10,Customer Service Representative,562
+2026-11,CA,Canada,11,Assistant-chef d’équipe,525
+2026-11,CA,Canada,12,Assistant Team Leader,519
+2026-11,BR,Brazil,1,Representante,1645
+2026-11,BR,Brazil,2,Vendedor,1181
+2026-11,BR,Brazil,3,Consultor de vendas,1138
+2026-11,BR,Brazil,4,Assistente administrativo,935
+2026-11,BR,Brazil,5,Recepcionista,664
+2026-11,BR,Brazil,6,Auxiliar de Serviços Gerais,624
+2026-11,BR,Brazil,7,Auxiliar Administrativo,593
+2026-11,BR,Brazil,8,Analista fiscal,549
+2026-11,BR,Brazil,9,Auxiliar de Limpeza,532
+2026-11,BR,Brazil,10,Auxiliar de Produção,491
+2026-11,BR,Brazil,11,Estagiário,477
+2026-11,BR,Brazil,12,Jovem Aprendiz,439
+2026-11,CN,China,1,销售经理,445
+2026-11,CN,China,2,人力资源实习生,390
+2026-11,CN,China,3,财务实习生,347
+2026-11,CN,China,4,(高级）医药代表 /（资深）产品专员,345
+2026-11,CN,China,5,实习生,293
+2026-11,CN,China,6,电气工程师,282
+2026-11,CN,China,7,销售工程师,250
+2026-11,CN,China,8,工艺工程师,241
+2026-11,CN,China,9,项目经理,241
+2026-11,CN,China,10,产品经理,235
+2026-11,CN,China,11,销售代表,230
+2026-11,CN,China,12,机械工程师,224
+2026-11,NL,Netherlands,1,Orderpicker,539
+2026-11,NL,Netherlands,2,Verkoopmedewerker,527
+2026-11,NL,Netherlands,3,Shopper,450
+2026-11,NL,Netherlands,4,Commercieel Medewerker Binnendienst,395
+2026-11,NL,Netherlands,5,Bijbaan Vakkenvuller,378
+2026-11,NL,Netherlands,6,Chauffeur,346
+2026-11,NL,Netherlands,7,Teamleider,346
+2026-11,NL,Netherlands,8,Vulploegmedewerker,337
+2026-11,NL,Netherlands,9,Winkelmedewerker,323
+2026-11,NL,Netherlands,10,Servicemonteur,289
+2026-11,NL,Netherlands,11,Werkvoorbereider,284
+2026-11,NL,Netherlands,12,Bijbaan Chauffeur,283
+2026-11,AU,Australia,1,Room Attendant,880
+2026-11,AU,Australia,2,Store Team Member,819
+2026-11,AU,Australia,3,Guest Service Agent,548
+2026-11,AU,Australia,4,Technical Officer Level 3 - Norfolk Island,500
+2026-11,AU,Australia,5,Technical Officer Level 4 - Willis Island,498
+2026-11,AU,Australia,6,Technical Officer Level 2 - Norfolk Island,498
+2026-11,AU,Australia,7,Technical Officer Level 2 - Giles,495
+2026-11,AU,Australia,8,Willis Island level 3 - Willis Island,495
+2026-11,AU,Australia,9,Technical Officer Level 2 - Willis Island,495
+2026-11,AU,Australia,10,Technical Officer Level 3 - Giles,495
+2026-11,AU,Australia,11,Project Manager,451
+2026-11,AU,Australia,12,Registered Nurse,433
+2026-11,ES,Spain,1,De Director/a Comercial a Empresario/a,434
+2026-11,ES,Spain,2,Responsable de Equipo de Artesanos,430
+2026-11,ES,Spain,3,Responsable Comercial,407
+2026-11,ES,Spain,4,Jefe de Equipo de Obras,353
+2026-11,ES,Spain,5,Fisioterapeuta,205
+2026-11,ES,Spain,6,Auxiliar administrativo,192
+2026-11,ES,Spain,7,Jefe de obra,183
+2026-11,ES,Spain,8,Responsable de Agencia de Reformas,150
+2026-11,ES,Spain,9,Data Engineer,138
+2026-11,ES,Spain,10,Camarero/a,137
+2026-11,ES,Spain,11,Recepcionista,120
+2026-11,ES,Spain,12,Project Manager,116
+2026-11,IT,Italy,1,Project Manager,290
+2026-11,IT,Italy,2,Progettista meccanico,282
+2026-11,IT,Italy,3,Venditore,224
+2026-11,IT,Italy,4,Contabile,221
+2026-11,IT,Italy,5,Magazziniere,207
+2026-11,IT,Italy,6,Payroll Specialist,206
+2026-11,IT,Italy,7,Agente immobiliare,152
+2026-11,IT,Italy,8,Manutentore Meccanico,142
+2026-11,IT,Italy,9,Impiegato amministrativo,140
+2026-11,IT,Italy,10,Farmacista,136
+2026-11,IT,Italy,11,Montatore meccanico,131
+2026-11,IT,Italy,12,Progettista elettrico,127
+2026-11,MX,Mexico,1,ASESOR DE VENTAS,344
+2026-11,MX,Mexico,2,Ejecutivo de ventas,212
+2026-11,MX,Mexico,3,REPRESENTANTE VENTAS,162
+2026-11,MX,Mexico,4,Auxiliar administrativo,143
+2026-11,MX,Mexico,5,"Account Executive, Software Development Services – Remote, Latin America",120
+2026-11,MX,Mexico,6,"Account Executive, Technology Consulting – Remote, Latin America",116
+2026-11,MX,Mexico,7,"Senior Python/Flask+React Fullstack Engineer - Remote, Latin America",112
+2026-11,MX,Mexico,8,"Senior Software Engineer (Python/Flask+React) - Remote, Latin America",111
+2026-11,MX,Mexico,9,Asesor de Credito Grupal,108
+2026-11,MX,Mexico,10,Promotor de Crédito Grupal,106
+2026-11,MX,Mexico,11,"Full Stack Laravel + React Developer - Remote, Latin America",106
+2026-11,MX,Mexico,12,"React Engineer - Remote, Latin America",105
+2026-11,PH,Philippines,1,Customer Service Representative,391
+2026-11,PH,Philippines,2,Executive Assistant,93
+2026-11,PH,Philippines,3,Call Center Representative,90
+2026-11,PH,Philippines,4,Account Manager,86
+2026-11,PH,Philippines,5,Appointment Setter,83
+2026-11,PH,Philippines,6,Sales Development Representative,79
+2026-11,PH,Philippines,7,Business Development Manager,79
+2026-11,PH,Philippines,8,Senior Accountant,76
+2026-11,PH,Philippines,9,Sales Manager,74
+2026-11,PH,Philippines,10,Project Manager,74
+2026-11,PH,Philippines,11,Sales Executive,71
+2026-11,PH,Philippines,12,Administrative Assistant,71
+2026-11,AE,United Arab Emirates,1,Customer Service Representative,355
+2026-11,AE,United Arab Emirates,2,Accountant,309
+2026-11,AE,United Arab Emirates,3,Supply Chain – Logistics – Coordinator,296
+2026-11,AE,United Arab Emirates,4,HR Assistant / HR Administrator / HR Support Officer,267
+2026-11,AE,United Arab Emirates,5,Business Development Manager,246
+2026-11,AE,United Arab Emirates,6,Sales Executive,231
+2026-11,AE,United Arab Emirates,7,Sales Associate,204
+2026-11,AE,United Arab Emirates,8,Online Chat Support Representative,201
+2026-11,AE,United Arab Emirates,9,Property Consultant,184
+2026-11,AE,United Arab Emirates,10,Data Analyst Trainee,181
+2026-11,AE,United Arab Emirates,11,Real Estate Agent,179
+2026-11,AE,United Arab Emirates,12,Administrative Assistant,177
+2026-11,PL,Poland,1,Kasjer - Sprzedawca / Kasjerka - Sprzedawczyni,208
+2026-11,PL,Poland,2,Pracownik / Pracownica Sklepu - również dla osób z orzeczeniem o niepełnosprawności,187
+2026-11,PL,Poland,3,Senior Software Engineer,172
+2026-11,PL,Poland,4,Sprzedawca / Sprzedawczyni na Stoisku Mięsnym,143
+2026-11,PL,Poland,5,Senior Data Engineer,134
+2026-11,PL,Poland,6,Senior Android Developer with Kotlin Multiplatform (f/m/x),126
+2026-11,PL,Poland,7,Senior Android Developer - Logistics & Digital Services (f/m/x),126
+2026-11,PL,Poland,8,Senior C++ Developer z QT (f/m/x),112
+2026-11,PL,Poland,9,Test Automation Engineer – banking sector (f/m/x),112
+2026-11,PL,Poland,10,Senior PLM Engineer - Aras PLM (f/m/x),112
+2026-11,PL,Poland,11,Data Scientist – Python & Cloud Data Platforms (f/m/x),112
+2026-11,PL,Poland,12,Senior ITSM Consultant with German (f/m/x),112
+2026-11,SE,Sweden,1,Säljare,82
+2026-11,SE,Sweden,2,Account Manager,70
+2026-11,SE,Sweden,3,Brand- och riskingenjörer,66
+2026-11,SE,Sweden,4,Projektledare,60
+2026-11,SE,Sweden,5,Sjuksköterska,57
+2026-11,SE,Sweden,6,Läkare,55
+2026-11,SE,Sweden,7,Data Engineer,53
+2026-11,SE,Sweden,8,Project Manager,48
+2026-11,SE,Sweden,9,Allmänspecialist,46
+2026-11,SE,Sweden,10,Undersköterska,45
+2026-11,SE,Sweden,11,HR Business Partner,44
+2026-11,SE,Sweden,12,Stationstekniker,43
+2026-11,CO,Colombia,1,Asesor comercial,160
+2026-11,CO,Colombia,2,Auxiliar contable,118
+2026-11,CO,Colombia,3,Ejecutivo comercial,83
+2026-11,CO,Colombia,4,Senior Java Developer,79
+2026-11,CO,Colombia,5,Auxiliar administrativo,66
+2026-11,CO,Colombia,6,Auxiliar de Bodega,66
+2026-11,CO,Colombia,7,Ejecutivo de ventas,53
+2026-11,CO,Colombia,8,Analista contable,52
+2026-11,CO,Colombia,9,Gestor(a) Comercial Tiempo Completo,49
+2026-11,CO,Colombia,10,Project Manager,48
+2026-11,CO,Colombia,11,Auxiliar de cocina,47
+2026-11,CO,Colombia,12,Software Engineer (AI Training),45
+2026-11,CH,Switzerland,1,Verkäufer:in Food,256
+2026-11,CH,Switzerland,2,Metzger:in (Fleischfachfrau / Fleischfachmann),116
+2026-11,CH,Switzerland,3,Verkäufer:in Kassen/Services,108
+2026-11,CH,Switzerland,4,Verkäufer:in Frischprodukte,107
+2026-11,CH,Switzerland,5,Elektroinstallateur / Fachspezialist Elektro- und Sicherungsanlagen (m/w/d),86
+2026-11,CH,Switzerland,6,Schöttli CNC-Polymechaniker (Erodierer) m/f/d,82
+2026-11,CH,Switzerland,7,Verkaufsberater:in,65
+2026-11,CH,Switzerland,8,Werkstattmitarbeiter Instandhaltung GGB (m/w/d),60
+2026-11,CH,Switzerland,9,Verkäuferin / Verkäufer (m/w/d),56
+2026-11,CH,Switzerland,10,Werkstattmitarbeiter Instandhaltung (m/w/d),55
+2026-11,CH,Switzerland,11,Mitarbeiter:in Gastronomie,54
+2026-11,CH,Switzerland,12,Lehrstelle als Detailhandelsassistent/in EBA Lebensmittel,50
+2026-11,BE,Belgium,1,Project Manager,110
+2026-11,BE,Belgium,2,Onthaalouder,99
+2026-11,BE,Belgium,3,Account Manager,96
+2026-11,BE,Belgium,4,Accountant,92
+2026-11,BE,Belgium,5,Business Analyst,92
+2026-11,BE,Belgium,6,Senior Accountant,85
+2026-11,BE,Belgium,7,Verpleegkundige thuisverpleging,77
+2026-11,BE,Belgium,8,Business Development Manager,74
+2026-11,BE,Belgium,9,Teamleader,63
+2026-11,BE,Belgium,10,Data Engineer,61
+2026-11,BE,Belgium,11,Reconversion : faites de votre expérience une agence de rénovation,60
+2026-11,BE,Belgium,12,SALES,59
+2026-11,SG,Singapore,1,Business Development Manager,89
+2026-11,SG,Singapore,2,Project Manager,87
+2026-11,SG,Singapore,3,Process Engineer II,70
+2026-11,SG,Singapore,4,Sr/ Technician (12h Shift),70
+2026-11,SG,Singapore,5,Toolroom Technician (8h Morning Shift) Fresh Graduate Welsome to Apply,70
+2026-11,SG,Singapore,6,Sr Lab Analyst I,66
+2026-11,SG,Singapore,7,Sr Finance Analyst,65
+2026-11,SG,Singapore,8,Extrusion Technician (12h shift) Fresh Graduate Welcome to Apply!,65
+2026-11,SG,Singapore,9,Business Analyst,61
+2026-11,SG,Singapore,10,"Associate Director, Commercial Operations – APAC",57
+2026-11,SG,Singapore,11,Process Engineer (1 year contract) Fresh Graduate Welcome to Apply!,56
+2026-11,SG,Singapore,12,"Sr Lab Analyst, Micro Lab",56
+2026-11,PT,Portugal,1,Data Engineer,169
+2026-11,PT,Portugal,2,DevOps Engineer,116
+2026-11,PT,Portugal,3,Business Analyst,109
+2026-11,PT,Portugal,4,Consultor imobiliário,90
+2026-11,PT,Portugal,5,Senior Data Engineer,80
+2026-11,PT,Portugal,6,Técnico de manutenção,68
+2026-11,PT,Portugal,7,Médico Veterinário - Tibi,59
+2026-11,PT,Portugal,8,Gestor Marketing Operacional e Comunicação - Torres Vedras,59
+2026-11,PT,Portugal,9,Java Developer,58
+2026-11,PT,Portugal,10,Project Manager,52
+2026-11,PT,Portugal,11,Assistente administrativo,50
+2026-11,PT,Portugal,12,Fisioterapeuta,46
+2026-11,PE,Peru,1,Asistente contable,110
+2026-11,PE,Peru,2,Asesor comercial,87
+2026-11,PE,Peru,3,Ejecutivo comercial,85
+2026-11,PE,Peru,4,Asistente Administrativo,71
+2026-11,PE,Peru,5,Ejecutivo de ventas,61
+2026-11,PE,Peru,6,Asesor de atencion al cliente / Sin experiencia,57
+2026-11,PE,Peru,7,Auxiliar contable,53
+2026-11,PE,Peru,8,"React Engineer - Remote, Latin America",50
+2026-11,PE,Peru,9,"Account Executive, Technology Consulting – Remote, Latin America",50
+2026-11,PE,Peru,10,"Account Executive, Software Development Services – Remote, Latin America",50
+2026-11,PE,Peru,11,"Senior Python/Flask+React Fullstack Engineer - Remote, Latin America",50
+2026-11,PE,Peru,12,Asesor Financiero Part Time,49
+2026-11,IE,Ireland,1,Sales Assistant,298
+2026-11,IE,Ireland,2,Project Manager,200
+2026-11,IE,Ireland,3,Deli Assistant,199
+2026-11,IE,Ireland,4,Cleaner,96
+2026-11,IE,Ireland,5,Healthcare Assistant,95
+2026-11,IE,Ireland,6,Social Care Worker,82
+2026-11,IE,Ireland,7,Business Development Manager,79
+2026-11,IE,Ireland,8,"Hiring Now! Teach English Overseas with Full Training, Visa Sponsorship & Career Support",78
+2026-11,IE,Ireland,9,Senior Software Engineer,71
+2026-11,IE,Ireland,10,Quantity Surveyor,69
+2026-11,IE,Ireland,11,Hiring Now! Entry-Level English Teacher (ESL) | No Experience Needed,66
+2026-11,IE,Ireland,12,Site Engineer,65
+2026-11,JP,Japan,1,Quality Assurance Rater - Japanese speakers in Japan,64
+2026-11,JP,Japan,2,Marketing Officer,60
+2026-11,JP,Japan,3,Japanese Language Expert,51
+2026-11,JP,Japan,4,Project Manager,49
+2026-11,JP,Japan,5,Manufacturing Operator,41
+2026-11,JP,Japan,6,Lead Fields Service Engineer- Semiconductor- Mandarin Bilingual,34
+2026-11,JP,Japan,7,Fields Service Engineer- Semiconductor- Mandarin Bilingual,32
+2026-11,JP,Japan,8,Fields Service - start up Engineer- Semiconductor,31
+2026-11,JP,Japan,9,Analyst II Data Engineering,29
+2026-11,JP,Japan,10,"Manager III, Customer Engineer",28
+2026-11,JP,Japan,11,Sales Manager,26
+2026-11,JP,Japan,12,AI Compiler Engineer,25
+2026-11,MY,Malaysia,1,Sales Executive,113
+2026-11,MY,Malaysia,2,Business Development Executive,93
+2026-11,MY,Malaysia,3,Business Development Manager,89
+2026-11,MY,Malaysia,4,Sales Manager,78
+2026-11,MY,Malaysia,5,Project Manager,63
+2026-11,MY,Malaysia,6,Finance Manager,58
+2026-11,MY,Malaysia,7,Account Executive,53
+2026-11,MY,Malaysia,8,Logistics Coordinator,52
+2026-11,MY,Malaysia,9,"Finance Application Systems Transformation Lead, P2P",49
+2026-11,MY,Malaysia,10,Marketing Executive,48
+2026-11,MY,Malaysia,11,Product Specialist,46
+2026-11,MY,Malaysia,12,Accountant,45
+2026-11,EG,Egypt,1,Sales Specialist,143
+2026-11,EG,Egypt,2,Accountant,136
+2026-11,EG,Egypt,3,Graphic Designer,116
+2026-11,EG,Egypt,4,Sales Executive,101
+2026-11,EG,Egypt,5,Customer Service Representative,100
+2026-11,EG,Egypt,6,Senior Accountant,98
+2026-11,EG,Egypt,7,Sales Engineer,98
+2026-11,EG,Egypt,8,Medical Sales Representative,81
+2026-11,EG,Egypt,9,Sales Manager,77
+2026-11,EG,Egypt,10,Account Manager,73
+2026-11,EG,Egypt,11,Senior Property Consultant,73
+2026-11,EG,Egypt,12,Property Consultant,72
+2026-11,ID,Indonesia,1,Sampoerna Internship Program - Commercial Intern,166
+2026-11,ID,Indonesia,2,Sales Executive,107
+2026-11,ID,Indonesia,3,Sales Manager,69
+2026-11,ID,Indonesia,4,FORKLIFT OPERATOR,68
+2026-11,ID,Indonesia,5,Account Manager,67
+2026-11,ID,Indonesia,6,Account Executive,66
+2026-11,ID,Indonesia,7,Quality Assurance Rater - Indonesian speakers in Indonesia,64
+2026-11,ID,Indonesia,8,Carwash Operator Lamar Sekarang,60
+2026-11,ID,Indonesia,9,Auto Detailing Operator Lamar Sekarang,59
+2026-11,ID,Indonesia,10,Videographer Lamar Sekarang,59
+2026-11,ID,Indonesia,11,RnD Staff Lamar Sekarang,59
+2026-11,ID,Indonesia,12,Teknisi Mesin Lamar Sekarang,59
+2026-11,ZA,South Africa,1,Salesperson,82
+2026-11,ZA,South Africa,2,IT Lecturer,71
+2026-11,ZA,South Africa,3,Sales Development Representative,62
+2026-11,ZA,South Africa,4,Team Member - Part time,58
+2026-11,ZA,South Africa,5,Accountant,55
+2026-11,ZA,South Africa,6,Operations Manager,55
+2026-11,ZA,South Africa,7,Sales Representative,55
+2026-11,ZA,South Africa,8,Project Manager,51
+2026-11,ZA,South Africa,9,Business Development Manager,50
+2026-11,ZA,South Africa,10,董事长行政秘书（经理级）,47
+2026-11,ZA,South Africa,11,Financial Advisor,46
+2026-11,ZA,South Africa,12,Finance Manager,43
+2026-11,CL,Chile,1,Ejecutivo de ventas,94
+2026-11,CL,Chile,2,Ejecutivo comercial,82
+2026-11,CL,Chile,3,Product Manager,47
+2026-11,CL,Chile,4,Prevencionista de Riesgos,40
+2026-11,CL,Chile,5,Analista Contable,31
+2026-11,CL,Chile,6,Ejecutivo de Venta Prod. Finan. JP Temp.,27
+2026-11,CL,Chile,7,Vendedor,26
+2026-11,CL,Chile,8,Principal Migration Automation Engineer,26
+2026-11,CL,Chile,9,Ejecutivo de Venta Prod. Finan. Pt Temp.,24
+2026-11,CL,Chile,10,Project Manager,24
+2026-11,CL,Chile,11,Reponedores Multifuncionales Nocturno,24
+2026-11,CL,Chile,12,Analista de contabilidad,24
+2026-11,VN,Vietnam,1,Business Development Manager,53
+2026-11,VN,Vietnam,2,Kế toán tổng hợp,51
+2026-11,VN,Vietnam,3,Sales Manager,49
+2026-11,VN,Vietnam,4,Software Engineer (AI Training),45
+2026-11,VN,Vietnam,5,General Accountant,44
+2026-11,VN,Vietnam,6,Account Manager,43
+2026-11,VN,Vietnam,7,Sales Executive,42
+2026-11,VN,Vietnam,8,Data Engineer,37
+2026-11,VN,Vietnam,9,Business Development Executive,36
+2026-11,VN,Vietnam,10,Project Manager,34
+2026-11,VN,Vietnam,11,Business Analyst,33
+2026-11,VN,Vietnam,12,Senior Data Engineer,31
+2026-11,AR,Argentina,1,Vendedor,120
+2026-11,AR,Argentina,2,Asesor comercial,91
+2026-11,AR,Argentina,3,Senior Java Developer,77
+2026-11,AR,Argentina,4,Agente inmobiliario,57
+2026-11,AR,Argentina,5,Product Manager,50
+2026-11,AR,Argentina,6,Ejecutivo de ventas,49
+2026-11,AR,Argentina,7,Ejecutivo comercial,44
+2026-11,AR,Argentina,8,Software Engineer (AI Training),36
+2026-11,AR,Argentina,9,"Full Stack Laravel + React Developer - Remote, Latin America",35
+2026-11,AR,Argentina,10,"Senior Python/Flask+React Fullstack Engineer - Remote, Latin America",35
+2026-11,AR,Argentina,11,"Account Executive, Technology Consulting – Remote, Latin America",35
+2026-11,AR,Argentina,12,"Senior Software Engineer (Python/Flask+React) - Remote, Latin America",35
+2026-11,AT,Austria,1,Modeberater (w/m/d),79
+2026-11,AT,Austria,2,Teamleiter (m/w/d) im Finanzvertrieb (German Speaking),63
+2026-11,AT,Austria,3,Finanzberater (m/w/d) - Einstieg mit Perspektive (German Speaking),63
+2026-11,AT,Austria,4,Kundenberater (m/w/d) – Karriere mit Zukunft und Perspektive (German Speaking),63
+2026-11,AT,Austria,5,Versicherungs- und Vorsorgeberater (m/w/d) (German Speaking),63
+2026-11,AT,Austria,6,Spezialist (m/w/d) für Baufinanzierung und Immobilienfinanzierung (German Speaking),56
+2026-11,AT,Austria,7,"Diplomierte Gesundheits- und Krankenpflegeperson mit Funktion ""Primary Nurse"" (w/m/d)",55
+2026-11,AT,Austria,8,"Verkäufer Feinkost (m/w/d) 20-38,5 Std./Wo",50
+2026-11,AT,Austria,9,Karrierechance für Quereinsteiger (m/w/d) im Finanzvertrieb (German Speaking),49
+2026-11,AT,Austria,10,Reinigungskraft (m/w/d),46
+2026-11,AT,Austria,11,Lehrling zur/m Einzelhandelskauffrau/mann,42
+2026-11,AT,Austria,12,Kassier:in mit Regalbetreuung,36
+2026-11,TR,Türkiye,1,Gayrimenkul Danışmanı,160
+2026-11,TR,Türkiye,2,Satış ve Pazarlama Uzmanı,144
+2026-11,TR,Türkiye,3,Satış Elemanı,106
+2026-11,TR,Türkiye,4,Satış Danışmanı,89
+2026-11,TR,Türkiye,5,Muhasebe Uzmanı,88
+2026-11,TR,Türkiye,6,Grafik Tasarımcısı,83
+2026-11,TR,Türkiye,7,Yönetici Asistanı,81
+2026-11,TR,Türkiye,8,Muhasebeci,76
+2026-11,TR,Türkiye,9,"Territory Manager, Cardio Pulmonary",73
+2026-11,TR,Türkiye,10,Marketing Manager - Neuromodulation,71
+2026-11,TR,Türkiye,11,Avukat,64
+2026-11,TR,Türkiye,12,inşaat mühendisi,63
+2026-11,CZ,Czechia,1,POKLADNÍ / ADMINISTRATIVA OBCHODU,137
+2026-11,CZ,Czechia,2,PRODEJCE NÁBYTKU,88
+2026-11,CZ,Czechia,3,SKLADNÍK / MONTÁŽNÍK,78
+2026-11,CZ,Czechia,4,PRODEJCE PLÁNOVANÝCH KUCHYNÍ,76
+2026-11,CZ,Czechia,5,Prodejce nábytku (brigáda),67
+2026-11,CZ,Czechia,6,Elektromechanik,64
+2026-11,CZ,Czechia,7,Editor/ka zpravodajství pro iDNES.cz,61
+2026-11,CZ,Czechia,8,Obchodní zástupce,60
+2026-11,CZ,Czechia,9,NAKLÁDKA LETADEL,60
+2026-11,CZ,Czechia,10,VÝŽIVOVÝ SPECIALISTA/KA - NUTRIČNÍ TERAPEUT Litoměřice,59
+2026-11,CZ,Czechia,11,Redaktor domácího zpravodajství sekce iDNES.cz,59
+2026-11,CZ,Czechia,12,Tiskař/ka,59
+2026-11,SA,Saudi Arabia,1,QA/QC - Civil / Mech. / E&I,184
+2026-11,SA,Saudi Arabia,2,Accountant,105
+2026-11,SA,Saudi Arabia,3,Sales Executive,89
+2026-11,SA,Saudi Arabia,4,Project Manager,78
+2026-11,SA,Saudi Arabia,5,Sales Specialist,74
+2026-11,SA,Saudi Arabia,6,Sales Manager,66
+2026-11,SA,Saudi Arabia,7,Business Development Manager,57
+2026-11,SA,Saudi Arabia,8,Sales Representative,49
+2026-11,SA,Saudi Arabia,9,محاسب,47
+2026-11,SA,Saudi Arabia,10,Administrative Assistant,47
+2026-11,SA,Saudi Arabia,11,Marketing Specialist,47
+2026-11,SA,Saudi Arabia,12,Sales Engineer,44
+2026-11,DK,Denmark,1,Ungarbejder under 18 år - aften og weekend,37
+2026-11,DK,Denmark,2,Project Manager,30
+2026-11,DK,Denmark,3,Ungarbejder under 18 år - dagtimer,24
+2026-11,DK,Denmark,4,AI Conversation Recording Contributor - Danish,24
+2026-11,DK,Denmark,5,Souschef,24
+2026-11,DK,Denmark,6,Key Account Manager,22
+2026-11,DK,Denmark,7,Sælger,21
+2026-11,DK,Denmark,8,Account Manager,20
+2026-11,DK,Denmark,9,Record Videos at Home with Your iPhone - Get $70,18
+2026-11,DK,Denmark,10,Record Videos at Home for AI - $70 One-Time Task,18
+2026-11,DK,Denmark,11,iPhone Video Data Collection - Paid Task ($70),18
+2026-11,DK,Denmark,12,Earn $70 Recording Videos at Home for AI,18
+2026-11,PK,Pakistan,1,Sales Executive,155
+2026-11,PK,Pakistan,2,Business Development Executive,118
+2026-11,PK,Pakistan,3,Video Editor,100
+2026-11,PK,Pakistan,4,Sales And Marketing Specialist,82
+2026-11,PK,Pakistan,5,Business Development Manager,81
+2026-11,PK,Pakistan,6,Accountant,79
+2026-11,PK,Pakistan,7,Sales Specialist,76
+2026-11,PK,Pakistan,8,Social Media Manager,74
+2026-11,PK,Pakistan,9,Graphic Designer,74
+2026-11,PK,Pakistan,10,Sales Development Representative,72
+2026-11,PK,Pakistan,11,Customer Service Representative,68
+2026-11,PK,Pakistan,12,Salesperson,50
+2026-11,IL,Israel,1,DevOps Engineer,83
+2026-11,IL,Israel,2,Product Manager,77
+2026-11,IL,Israel,3,Senior Software Engineer,65
+2026-11,IL,Israel,4,System Engineer,57
+2026-11,IL,Israel,5,Senior Product Manager,53
+2026-11,IL,Israel,6,Full Stack Engineer,53
+2026-11,IL,Israel,7,Software Engineer,53
+2026-11,IL,Israel,8,Assistant Controller,50
+2026-11,IL,Israel,9,Data Engineer,42
+2026-11,IL,Israel,10,Project Manager,38
+2026-11,IL,Israel,11,AI Engineer,37
+2026-11,IL,Israel,12,Data Scientist,37
+2026-11,RO,Romania,1,"医学总监
+【
+合肥-经开区
+】",61
+2026-11,RO,Romania,2,Software Engineer (AI Training),57
+2026-11,RO,Romania,3,"肿瘤医学经理/医学专员
+【
+合肥-经开区
+】",54
+2026-11,RO,Romania,4,"CRA
+【
+合肥-经开区
+】",50
+2026-11,RO,Romania,5,Project Manager,40
+2026-11,RO,Romania,6,Data Engineer,33
+2026-11,RO,Romania,7,Software Engineer,33
+2026-11,RO,Romania,8,Consultant financiar,32
+2026-11,RO,Romania,9,"商务 BD
+【
+合肥-经开区
+】",31
+2026-11,RO,Romania,10,Senior Java Software Engineer,31
+2026-11,RO,Romania,11,"商务BD
+【
+合肥-经开区
+】",31
+2026-11,RO,Romania,12,Senior DevOps Engineer,30
+2026-11,TH,Thailand,1,Sales Manager,59
+2026-11,TH,Thailand,2,Sales Executive,53
+2026-11,TH,Thailand,3,Business Development Manager,51
+2026-11,TH,Thailand,4,Accountant,49
+2026-11,TH,Thailand,5,Project Manager,38
+2026-11,TH,Thailand,6,Junior Accountant,38
+2026-11,TH,Thailand,7,Graphic Designer,33
+2026-11,TH,Thailand,8,Sales Representative,32
+2026-11,TH,Thailand,9,Marketing Manager,32
+2026-11,TH,Thailand,10,Senior Accountant,31
+2026-11,TH,Thailand,11,Account Manager,31
+2026-11,TH,Thailand,12,Field Service Engineer,30

@@ -1,0 +1,411 @@
+month,country_code,country,rank,industry,postings,pct,base
+2026-11,US,United States,1,Hospitals and Health Care,611416,15.5,3952613
+2026-11,US,United States,2,Staffing and Recruiting,375968,9.5,3952613
+2026-11,US,United States,3,Retail,290774,7.4,3952613
+2026-11,US,United States,4,IT Services and IT Consulting,125096,3.2,3952613
+2026-11,US,United States,5,Financial Services,110545,2.8,3952613
+2026-11,US,United States,6,Software Development,107441,2.7,3952613
+2026-11,US,United States,7,Restaurants,107237,2.7,3952613
+2026-11,US,United States,8,Construction,86313,2.2,3952613
+2026-11,US,United States,9,Business Consulting and Services,67084,1.7,3952613
+2026-11,US,United States,10,Defense and Space Manufacturing,66419,1.7,3952613
+2026-11,DE,Germany,1,Retail,47749,9.0,531462
+2026-11,DE,Germany,2,Hospitals and Health Care,45356,8.5,531462
+2026-11,DE,Germany,3,IT Services and IT Consulting,26097,4.9,531462
+2026-11,DE,Germany,4,Construction,18024,3.4,531462
+2026-11,DE,Germany,5,"Transportation, Logistics, Supply Chain and Storage",17390,3.3,531462
+2026-11,DE,Germany,6,Education Administration Programs,17190,3.2,531462
+2026-11,DE,Germany,7,Hospitality,14729,2.8,531462
+2026-11,DE,Germany,8,Software Development,13420,2.5,531462
+2026-11,DE,Germany,9,Business Consulting and Services,13262,2.5,531462
+2026-11,DE,Germany,10,Wellness and Fitness Services,13255,2.5,531462
+2026-11,GB,United Kingdom,1,Hospitals and Health Care,39581,9.8,405056
+2026-11,GB,United Kingdom,2,Retail,31086,7.7,405056
+2026-11,GB,United Kingdom,3,IT Services and IT Consulting,14998,3.7,405056
+2026-11,GB,United Kingdom,4,Software Development,13207,3.3,405056
+2026-11,GB,United Kingdom,5,Financial Services,12381,3.1,405056
+2026-11,GB,United Kingdom,6,Staffing and Recruiting,12033,3.0,405056
+2026-11,GB,United Kingdom,7,Hospitality,11794,2.9,405056
+2026-11,GB,United Kingdom,8,"Technology, Information and Internet",10517,2.6,405056
+2026-11,GB,United Kingdom,9,Construction,9801,2.4,405056
+2026-11,GB,United Kingdom,10,Government Administration,8955,2.2,405056
+2026-11,IN,India,1,IT Services and IT Consulting,57067,15.3,372387
+2026-11,IN,India,2,Staffing and Recruiting,20776,5.6,372387
+2026-11,IN,India,3,Software Development,20630,5.5,372387
+2026-11,IN,India,4,Financial Services,17318,4.7,372387
+2026-11,IN,India,5,Business Consulting and Services,16866,4.5,372387
+2026-11,IN,India,6,"Technology, Information and Internet",14660,3.9,372387
+2026-11,IN,India,7,Banking,12831,3.4,372387
+2026-11,IN,India,8,Professional Services,10190,2.7,372387
+2026-11,IN,India,9,Advertising Services,7382,2.0,372387
+2026-11,IN,India,10,Education,7159,1.9,372387
+2026-11,FR,France,1,IT Services and IT Consulting,18315,5.6,327881
+2026-11,FR,France,2,Business Consulting and Services,15638,4.8,327881
+2026-11,FR,France,3,Software Development,15625,4.8,327881
+2026-11,FR,France,4,Retail,13078,4.0,327881
+2026-11,FR,France,5,Hospitals and Health Care,11472,3.5,327881
+2026-11,FR,France,6,Construction,10260,3.1,327881
+2026-11,FR,France,7,Individual and Family Services,10010,3.1,327881
+2026-11,FR,France,8,Civic and Social Organizations,9693,3.0,327881
+2026-11,FR,France,9,Real Estate,8256,2.5,327881
+2026-11,FR,France,10,"Technology, Information and Internet",7736,2.4,327881
+2026-11,CA,Canada,1,Hospitals and Health Care,29595,10.8,272933
+2026-11,CA,Canada,2,Retail,28552,10.5,272933
+2026-11,CA,Canada,3,IT Services and IT Consulting,13280,4.9,272933
+2026-11,CA,Canada,4,Staffing and Recruiting,10208,3.7,272933
+2026-11,CA,Canada,5,Financial Services,9979,3.7,272933
+2026-11,CA,Canada,6,Software Development,8164,3.0,272933
+2026-11,CA,Canada,7,"Retail, Manufacturing, and Retail Groceries",7796,2.9,272933
+2026-11,CA,Canada,8,Banking,7171,2.6,272933
+2026-11,CA,Canada,9,Construction,6615,2.4,272933
+2026-11,CA,Canada,10,Business Consulting and Services,5348,2.0,272933
+2026-11,BR,Brazil,1,Retail,27753,11.9,233205
+2026-11,BR,Brazil,2,IT Services and IT Consulting,17091,7.3,233205
+2026-11,BR,Brazil,3,Human Resources Services,13361,5.7,233205
+2026-11,BR,Brazil,4,Financial Services,7395,3.2,233205
+2026-11,BR,Brazil,5,Wellness and Fitness Services,6724,2.9,233205
+2026-11,BR,Brazil,6,"Technology, Information and Internet",6036,2.6,233205
+2026-11,BR,Brazil,7,Business Consulting and Services,5856,2.5,233205
+2026-11,BR,Brazil,8,Software Development,5395,2.3,233205
+2026-11,BR,Brazil,9,"Transportation, Logistics, Supply Chain and Storage",4676,2.0,233205
+2026-11,BR,Brazil,10,Hospitals and Health Care,4622,2.0,233205
+2026-11,CN,China,1,Pharmaceutical Manufacturing,16467,10.7,153586
+2026-11,CN,China,2,Insurance,10299,6.7,153586
+2026-11,CN,China,3,Software Development,8911,5.8,153586
+2026-11,CN,China,4,"Technology, Information and Internet",7435,4.8,153586
+2026-11,CN,China,5,"Appliances, Electrical, and Electronics Manufacturing",6961,4.5,153586
+2026-11,CN,China,6,Business Consulting and Services,6757,4.4,153586
+2026-11,CN,China,7,IT Services and IT Consulting,4782,3.1,153586
+2026-11,CN,China,8,Semiconductor Manufacturing,4703,3.1,153586
+2026-11,CN,China,9,Wholesale,4159,2.7,153586
+2026-11,CN,China,10,Outsourcing/Offshoring,3423,2.2,153586
+2026-11,NL,Netherlands,1,Staffing and Recruiting,10654,7.1,151058
+2026-11,NL,Netherlands,2,Hospitals and Health Care,10508,7.0,151058
+2026-11,NL,Netherlands,3,Software Development,9900,6.6,151058
+2026-11,NL,Netherlands,4,Retail,8674,5.7,151058
+2026-11,NL,Netherlands,5,IT Services and IT Consulting,4813,3.2,151058
+2026-11,NL,Netherlands,6,Education Administration Programs,4235,2.8,151058
+2026-11,NL,Netherlands,7,Construction,4105,2.7,151058
+2026-11,NL,Netherlands,8,Human Resources Services,3982,2.6,151058
+2026-11,NL,Netherlands,9,Government Administration,3903,2.6,151058
+2026-11,NL,Netherlands,10,Financial Services,3781,2.5,151058
+2026-11,AU,Australia,1,Hospitals and Health Care,11663,9.3,125028
+2026-11,AU,Australia,2,Environmental Services,8143,6.5,125028
+2026-11,AU,Australia,3,Hospitality,7147,5.7,125028
+2026-11,AU,Australia,4,Staffing and Recruiting,7005,5.6,125028
+2026-11,AU,Australia,5,Retail,6863,5.5,125028
+2026-11,AU,Australia,6,IT Services and IT Consulting,5405,4.3,125028
+2026-11,AU,Australia,7,Government Administration,4809,3.8,125028
+2026-11,AU,Australia,8,"Technology, Information and Internet",4080,3.3,125028
+2026-11,AU,Australia,9,Software Development,3510,2.8,125028
+2026-11,AU,Australia,10,Education Administration Programs,3285,2.6,125028
+2026-11,ES,Spain,1,IT Services and IT Consulting,10783,9.9,108903
+2026-11,ES,Spain,2,Construction,4008,3.7,108903
+2026-11,ES,Spain,3,Software Development,3775,3.5,108903
+2026-11,ES,Spain,4,"Technology, Information and Internet",3596,3.3,108903
+2026-11,ES,Spain,5,Business Consulting and Services,3444,3.2,108903
+2026-11,ES,Spain,6,Hospitality,3200,2.9,108903
+2026-11,ES,Spain,7,Retail,2667,2.4,108903
+2026-11,ES,Spain,8,Engineering Services,2327,2.1,108903
+2026-11,ES,Spain,9,Human Resources Services,2229,2.0,108903
+2026-11,ES,Spain,10,Hospitals and Health Care,1863,1.7,108903
+2026-11,IT,Italy,1,IT Services and IT Consulting,7190,7.0,102011
+2026-11,IT,Italy,2,Retail,4677,4.6,102011
+2026-11,IT,Italy,3,Business Consulting and Services,4311,4.2,102011
+2026-11,IT,Italy,4,Hospitality,4063,4.0,102011
+2026-11,IT,Italy,5,Government Administration,3653,3.6,102011
+2026-11,IT,Italy,6,Human Resources Services,3278,3.2,102011
+2026-11,IT,Italy,7,Manufacturing,2155,2.1,102011
+2026-11,IT,Italy,8,Research Services,2090,2.0,102011
+2026-11,IT,Italy,9,Software Development,1989,1.9,102011
+2026-11,IT,Italy,10,Utilities,1795,1.8,102011
+2026-11,MX,Mexico,1,IT Services and IT Consulting,8118,9.2,88217
+2026-11,MX,Mexico,2,Software Development,5661,6.4,88217
+2026-11,MX,Mexico,3,Financial Services,5358,6.1,88217
+2026-11,MX,Mexico,4,Retail,3646,4.1,88217
+2026-11,MX,Mexico,5,"Technology, Information and Internet",2901,3.3,88217
+2026-11,MX,Mexico,6,Business Consulting and Services,2594,2.9,88217
+2026-11,MX,Mexico,7,"Appliances, Electrical, and Electronics Manufacturing",2529,2.9,88217
+2026-11,MX,Mexico,8,"Transportation, Logistics, Supply Chain and Storage",2435,2.8,88217
+2026-11,MX,Mexico,9,Pharmaceutical Manufacturing,2096,2.4,88217
+2026-11,MX,Mexico,10,Manufacturing,1988,2.3,88217
+2026-11,PH,Philippines,1,Outsourcing and Offshoring Consulting,7072,10.0,71033
+2026-11,PH,Philippines,2,IT Services and IT Consulting,6811,9.6,71033
+2026-11,PH,Philippines,3,Business Consulting and Services,4243,6.0,71033
+2026-11,PH,Philippines,4,Financial Services,3623,5.1,71033
+2026-11,PH,Philippines,5,Software Development,2793,3.9,71033
+2026-11,PH,Philippines,6,Staffing and Recruiting,2551,3.6,71033
+2026-11,PH,Philippines,7,Real Estate,2503,3.5,71033
+2026-11,PH,Philippines,8,Human Resources Services,2388,3.4,71033
+2026-11,PH,Philippines,9,Banking,2209,3.1,71033
+2026-11,PH,Philippines,10,Retail,1992,2.8,71033
+2026-11,AE,United Arab Emirates,1,Hospitality,4826,7.7,62947
+2026-11,AE,United Arab Emirates,2,Human Resources Services,3755,6.0,62947
+2026-11,AE,United Arab Emirates,3,IT Services and IT Consulting,3177,5.0,62947
+2026-11,AE,United Arab Emirates,4,Staffing and Recruiting,2803,4.5,62947
+2026-11,AE,United Arab Emirates,5,Real Estate,2689,4.3,62947
+2026-11,AE,United Arab Emirates,6,Business Consulting and Services,2161,3.4,62947
+2026-11,AE,United Arab Emirates,7,"Technology, Information and Internet",1845,2.9,62947
+2026-11,AE,United Arab Emirates,8,Construction,1822,2.9,62947
+2026-11,AE,United Arab Emirates,9,Hospitals and Health Care,1531,2.4,62947
+2026-11,AE,United Arab Emirates,10,Financial Services,1458,2.3,62947
+2026-11,PL,Poland,1,IT Services and IT Consulting,14158,26.6,53165
+2026-11,PL,Poland,2,"Technology, Information and Internet",3617,6.8,53165
+2026-11,PL,Poland,3,Software Development,2414,4.5,53165
+2026-11,PL,Poland,4,Retail,1697,3.2,53165
+2026-11,PL,Poland,5,Business Consulting and Services,1576,3.0,53165
+2026-11,PL,Poland,6,Financial Services,1412,2.7,53165
+2026-11,PL,Poland,7,Banking,1306,2.5,53165
+2026-11,PL,Poland,8,Automation Machinery Manufacturing,1287,2.4,53165
+2026-11,PL,Poland,9,Pharmaceutical Manufacturing,860,1.6,53165
+2026-11,PL,Poland,10,Construction,800,1.5,53165
+2026-11,SE,Sweden,1,Government Administration,12765,25.7,49612
+2026-11,SE,Sweden,2,Hospitals and Health Care,3275,6.6,49612
+2026-11,SE,Sweden,3,IT Services and IT Consulting,2666,5.4,49612
+2026-11,SE,Sweden,4,Staffing and Recruiting,1495,3.0,49612
+2026-11,SE,Sweden,5,Retail,1326,2.7,49612
+2026-11,SE,Sweden,6,Software Development,1291,2.6,49612
+2026-11,SE,Sweden,7,Higher Education,1022,2.1,49612
+2026-11,SE,Sweden,8,Construction,831,1.7,49612
+2026-11,SE,Sweden,9,Business Consulting and Services,676,1.4,49612
+2026-11,SE,Sweden,10,Engineering Services,630,1.3,49612
+2026-11,CO,Colombia,1,IT Services and IT Consulting,4928,11.2,43875
+2026-11,CO,Colombia,2,Human Resources Services,1851,4.2,43875
+2026-11,CO,Colombia,3,Consumer Services,1532,3.5,43875
+2026-11,CO,Colombia,4,Software Development,1419,3.2,43875
+2026-11,CO,Colombia,5,Financial Services,1341,3.1,43875
+2026-11,CO,Colombia,6,Advertising Services,1238,2.8,43875
+2026-11,CO,Colombia,7,"Technology, Information and Internet",1222,2.8,43875
+2026-11,CO,Colombia,8,Business Consulting and Services,1000,2.3,43875
+2026-11,CO,Colombia,9,"Consumer Services, Manufacturing, and Individual and Family Services",965,2.2,43875
+2026-11,CO,Colombia,10,"Retail Office Equipment, Transportation, Logistics, Supply Chain and Storage, and Freight and Package Transportation",950,2.2,43875
+2026-11,CH,Switzerland,1,Retail,3598,8.3,43241
+2026-11,CH,Switzerland,2,IT Services and IT Consulting,2088,4.8,43241
+2026-11,CH,Switzerland,3,Government Administration,1966,4.5,43241
+2026-11,CH,Switzerland,4,Hospitals and Health Care,1953,4.5,43241
+2026-11,CH,Switzerland,5,Staffing and Recruiting,1509,3.5,43241
+2026-11,CH,Switzerland,6,Insurance,1068,2.5,43241
+2026-11,CH,Switzerland,7,Software Development,1053,2.4,43241
+2026-11,CH,Switzerland,8,Pharmaceutical Manufacturing,1030,2.4,43241
+2026-11,CH,Switzerland,9,Construction,940,2.2,43241
+2026-11,CH,Switzerland,10,"Technology, Information and Internet",920,2.1,43241
+2026-11,BE,Belgium,1,IT Services and IT Consulting,3338,7.8,43047
+2026-11,BE,Belgium,2,Human Resources Services,3262,7.6,43047
+2026-11,BE,Belgium,3,Hospitals and Health Care,2146,5.0,43047
+2026-11,BE,Belgium,4,Staffing and Recruiting,1889,4.4,43047
+2026-11,BE,Belgium,5,Construction,1516,3.5,43047
+2026-11,BE,Belgium,6,Business Consulting and Services,1330,3.1,43047
+2026-11,BE,Belgium,7,Software Development,1309,3.0,43047
+2026-11,BE,Belgium,8,Retail,1156,2.7,43047
+2026-11,BE,Belgium,9,Financial Services,944,2.2,43047
+2026-11,BE,Belgium,10,Manufacturing,849,2.0,43047
+2026-11,SG,Singapore,1,IT Services and IT Consulting,3434,8.2,42087
+2026-11,SG,Singapore,2,Financial Services,2534,6.0,42087
+2026-11,SG,Singapore,3,"Technology, Information and Internet",2255,5.4,42087
+2026-11,SG,Singapore,4,Software Development,1986,4.7,42087
+2026-11,SG,Singapore,5,Staffing and Recruiting,1804,4.3,42087
+2026-11,SG,Singapore,6,Hospitals and Health Care,1440,3.4,42087
+2026-11,SG,Singapore,7,Banking,1433,3.4,42087
+2026-11,SG,Singapore,8,Business Consulting and Services,996,2.4,42087
+2026-11,SG,Singapore,9,Hospitality,950,2.3,42087
+2026-11,SG,Singapore,10,Medical Equipment Manufacturing,917,2.2,42087
+2026-11,PT,Portugal,1,IT Services and IT Consulting,6702,17.8,37710
+2026-11,PT,Portugal,2,Software Development,1741,4.6,37710
+2026-11,PT,Portugal,3,Retail,1495,4.0,37710
+2026-11,PT,Portugal,4,Construction,1012,2.7,37710
+2026-11,PT,Portugal,5,Textile Manufacturing,975,2.6,37710
+2026-11,PT,Portugal,6,Business Consulting and Services,948,2.5,37710
+2026-11,PT,Portugal,7,Human Resources Services,938,2.5,37710
+2026-11,PT,Portugal,8,Financial Services,919,2.4,37710
+2026-11,PT,Portugal,9,Hospitality,905,2.4,37710
+2026-11,PT,Portugal,10,"Technology, Information and Internet",849,2.3,37710
+2026-11,PE,Peru,1,Telecommunications,3602,9.6,37341
+2026-11,PE,Peru,2,IT Services and IT Consulting,3182,8.5,37341
+2026-11,PE,Peru,3,Software Development,2715,7.3,37341
+2026-11,PE,Peru,4,Financial Services,1826,4.9,37341
+2026-11,PE,Peru,5,Retail,1501,4.0,37341
+2026-11,PE,Peru,6,Human Resources Services,1350,3.6,37341
+2026-11,PE,Peru,7,Business Consulting and Services,1206,3.2,37341
+2026-11,PE,Peru,8,Consumer Services,968,2.6,37341
+2026-11,PE,Peru,9,Mining,814,2.2,37341
+2026-11,PE,Peru,10,"Transportation, Logistics, Supply Chain and Storage",797,2.1,37341
+2026-11,IE,Ireland,1,Retail,2652,7.3,36223
+2026-11,IE,Ireland,2,Hospitals and Health Care,2303,6.4,36223
+2026-11,IE,Ireland,3,Software Development,1860,5.1,36223
+2026-11,IE,Ireland,4,Staffing and Recruiting,1853,5.1,36223
+2026-11,IE,Ireland,5,IT Services and IT Consulting,1373,3.8,36223
+2026-11,IE,Ireland,6,Financial Services,1280,3.5,36223
+2026-11,IE,Ireland,7,Construction,1233,3.4,36223
+2026-11,IE,Ireland,8,Pharmaceutical Manufacturing,1077,3.0,36223
+2026-11,IE,Ireland,9,"Technology, Information and Internet",1030,2.8,36223
+2026-11,IE,Ireland,10,Hospitality,1007,2.8,36223
+2026-11,JP,Japan,1,Human Resources,7547,23.2,32544
+2026-11,JP,Japan,2,Software Development,2125,6.5,32544
+2026-11,JP,Japan,3,IT Services and IT Consulting,1877,5.8,32544
+2026-11,JP,Japan,4,Staffing and Recruiting,1462,4.5,32544
+2026-11,JP,Japan,5,Business Consulting and Services,1238,3.8,32544
+2026-11,JP,Japan,6,"Appliances, Electrical, and Electronics Manufacturing",1162,3.6,32544
+2026-11,JP,Japan,7,Hospitality,1077,3.3,32544
+2026-11,JP,Japan,8,"Technology, Information and Internet",997,3.1,32544
+2026-11,JP,Japan,9,Pharmaceutical Manufacturing,898,2.8,32544
+2026-11,JP,Japan,10,"Retail, Online and Mail Order Retail, and Retail Apparel and Fashion",647,2.0,32544
+2026-11,MY,Malaysia,1,IT Services and IT Consulting,2700,9.0,30143
+2026-11,MY,Malaysia,2,Financial Services,1877,6.2,30143
+2026-11,MY,Malaysia,3,Staffing and Recruiting,1306,4.3,30143
+2026-11,MY,Malaysia,4,"Technology, Information and Internet",1172,3.9,30143
+2026-11,MY,Malaysia,5,Semiconductor Manufacturing,1153,3.8,30143
+2026-11,MY,Malaysia,6,Software Development,1095,3.6,30143
+2026-11,MY,Malaysia,7,"Appliances, Electrical, and Electronics Manufacturing",918,3.0,30143
+2026-11,MY,Malaysia,8,Business Consulting and Services,910,3.0,30143
+2026-11,MY,Malaysia,9,Hospitality,874,2.9,30143
+2026-11,MY,Malaysia,10,Banking,837,2.8,30143
+2026-11,EG,Egypt,1,IT Services and IT Consulting,1730,6.1,28432
+2026-11,EG,Egypt,2,Real Estate,1472,5.2,28432
+2026-11,EG,Egypt,3,Outsourcing and Offshoring Consulting,1381,4.9,28432
+2026-11,EG,Egypt,4,Hospitality,1251,4.4,28432
+2026-11,EG,Egypt,5,Business Consulting and Services,1211,4.3,28432
+2026-11,EG,Egypt,6,Construction,1123,3.9,28432
+2026-11,EG,Egypt,7,Professional Services,1052,3.7,28432
+2026-11,EG,Egypt,8,Software Development,934,3.3,28432
+2026-11,EG,Egypt,9,"Technology, Information and Internet",868,3.1,28432
+2026-11,EG,Egypt,10,Human Resources Services,860,3.0,28432
+2026-11,ID,Indonesia,1,IT Services and IT Consulting,2629,9.3,28308
+2026-11,ID,Indonesia,2,Financial Services,1915,6.8,28308
+2026-11,ID,Indonesia,3,"Technology, Information and Internet",1385,4.9,28308
+2026-11,ID,Indonesia,4,Hospitality,1126,4.0,28308
+2026-11,ID,Indonesia,5,Education,973,3.4,28308
+2026-11,ID,Indonesia,6,Business Consulting and Services,892,3.2,28308
+2026-11,ID,Indonesia,7,Software Development,740,2.6,28308
+2026-11,ID,Indonesia,8,Food and Beverage Manufacturing,704,2.5,28308
+2026-11,ID,Indonesia,9,Retail,639,2.3,28308
+2026-11,ID,Indonesia,10,Advertising Services,534,1.9,28308
+2026-11,ZA,South Africa,1,Staffing and Recruiting,3308,13.1,25302
+2026-11,ZA,South Africa,2,Financial Services,2197,8.7,25302
+2026-11,ZA,South Africa,3,IT Services and IT Consulting,1550,6.1,25302
+2026-11,ZA,South Africa,4,Retail,1151,4.5,25302
+2026-11,ZA,South Africa,5,Higher Education,804,3.2,25302
+2026-11,ZA,South Africa,6,Business Consulting and Services,715,2.8,25302
+2026-11,ZA,South Africa,7,"Technology, Information and Internet",658,2.6,25302
+2026-11,ZA,South Africa,8,Software Development,634,2.5,25302
+2026-11,ZA,South Africa,9,Human Resources Services,608,2.4,25302
+2026-11,ZA,South Africa,10,Mining,452,1.8,25302
+2026-11,CL,Chile,1,Retail,2561,10.4,24667
+2026-11,CL,Chile,2,IT Services and IT Consulting,1934,7.8,24667
+2026-11,CL,Chile,3,Security and Investigations,897,3.6,24667
+2026-11,CL,Chile,4,Outsourcing and Offshoring Consulting,887,3.6,24667
+2026-11,CL,Chile,5,Mining,790,3.2,24667
+2026-11,CL,Chile,6,Software Development,743,3.0,24667
+2026-11,CL,Chile,7,Banking,711,2.9,24667
+2026-11,CL,Chile,8,Financial Services,650,2.6,24667
+2026-11,CL,Chile,9,Civil Engineering,635,2.6,24667
+2026-11,CL,Chile,10,Human Resources Services,635,2.6,24667
+2026-11,VN,Vietnam,1,IT Services and IT Consulting,2587,10.8,23890
+2026-11,VN,Vietnam,2,Banking,1523,6.4,23890
+2026-11,VN,Vietnam,3,Software Development,1456,6.1,23890
+2026-11,VN,Vietnam,4,Business Consulting and Services,1150,4.8,23890
+2026-11,VN,Vietnam,5,Human Resources Services,895,3.7,23890
+2026-11,VN,Vietnam,6,"Technology, Information and Internet",814,3.4,23890
+2026-11,VN,Vietnam,7,Retail,793,3.3,23890
+2026-11,VN,Vietnam,8,Financial Services,772,3.2,23890
+2026-11,VN,Vietnam,9,Hospitality,693,2.9,23890
+2026-11,VN,Vietnam,10,"Transportation, Logistics, Supply Chain and Storage",448,1.9,23890
+2026-11,AR,Argentina,1,IT Services and IT Consulting,2669,12.4,21580
+2026-11,AR,Argentina,2,Staffing and Recruiting,1635,7.6,21580
+2026-11,AR,Argentina,3,Human Resources Services,1227,5.7,21580
+2026-11,AR,Argentina,4,Software Development,944,4.4,21580
+2026-11,AR,Argentina,5,Business Consulting and Services,860,4.0,21580
+2026-11,AR,Argentina,6,Financial Services,703,3.3,21580
+2026-11,AR,Argentina,7,"Technology, Information and Internet",664,3.1,21580
+2026-11,AR,Argentina,8,"Software Development, IT Services and IT Consulting, and Technology, Information and Internet",480,2.2,21580
+2026-11,AR,Argentina,9,Advertising Services,462,2.1,21580
+2026-11,AR,Argentina,10,Hospitals and Health Care,441,2.0,21580
+2026-11,AT,Austria,1,Retail,2583,11.6,22217
+2026-11,AT,Austria,2,IT Services and IT Consulting,1205,5.4,22217
+2026-11,AT,Austria,3,Business Consulting and Services,952,4.3,22217
+2026-11,AT,Austria,4,Non-profit Organizations,926,4.2,22217
+2026-11,AT,Austria,5,Software Development,887,4.0,22217
+2026-11,AT,Austria,6,Staffing and Recruiting,761,3.4,22217
+2026-11,AT,Austria,7,Hospitality,735,3.3,22217
+2026-11,AT,Austria,8,Hospitals and Health Care,657,3.0,22217
+2026-11,AT,Austria,9,Construction,613,2.8,22217
+2026-11,AT,Austria,10,Banking,608,2.7,22217
+2026-11,TR,Türkiye,1,Software Development,1180,5.8,20288
+2026-11,TR,Türkiye,2,IT Services and IT Consulting,901,4.4,20288
+2026-11,TR,Türkiye,3,"Technology, Information and Internet",703,3.5,20288
+2026-11,TR,Türkiye,4,Hospitals and Health Care,601,3.0,20288
+2026-11,TR,Türkiye,5,Construction,502,2.5,20288
+2026-11,TR,Türkiye,6,Advertising Services,472,2.3,20288
+2026-11,TR,Türkiye,7,Retail,456,2.2,20288
+2026-11,TR,Türkiye,8,Hospitality,413,2.0,20288
+2026-11,TR,Türkiye,9,Retail Apparel and Fashion,389,1.9,20288
+2026-11,TR,Türkiye,10,Financial Services,378,1.9,20288
+2026-11,CZ,Czechia,1,Retail,2325,11.0,21120
+2026-11,CZ,Czechia,2,Software Development,976,4.6,21120
+2026-11,CZ,Czechia,3,Furniture and Home Furnishings Manufacturing,976,4.6,21120
+2026-11,CZ,Czechia,4,IT Services and IT Consulting,956,4.5,21120
+2026-11,CZ,Czechia,5,Wellness and Fitness Services,821,3.9,21120
+2026-11,CZ,Czechia,6,Insurance,698,3.3,21120
+2026-11,CZ,Czechia,7,Oil and Gas,677,3.2,21120
+2026-11,CZ,Czechia,8,Food and Beverage Services,674,3.2,21120
+2026-11,CZ,Czechia,9,Financial Services,490,2.3,21120
+2026-11,CZ,Czechia,10,Media Production,481,2.3,21120
+2026-11,SA,Saudi Arabia,1,IT Services and IT Consulting,1431,7.8,18333
+2026-11,SA,Saudi Arabia,2,Hospitality,1036,5.7,18333
+2026-11,SA,Saudi Arabia,3,Construction,880,4.8,18333
+2026-11,SA,Saudi Arabia,4,Business Consulting and Services,691,3.8,18333
+2026-11,SA,Saudi Arabia,5,Software Development,675,3.7,18333
+2026-11,SA,Saudi Arabia,6,Staffing and Recruiting,619,3.4,18333
+2026-11,SA,Saudi Arabia,7,Real Estate,468,2.6,18333
+2026-11,SA,Saudi Arabia,8,Hospitals and Health Care,462,2.5,18333
+2026-11,SA,Saudi Arabia,9,Advertising Services,420,2.3,18333
+2026-11,SA,Saudi Arabia,10,Human Resources Services,402,2.2,18333
+2026-11,DK,Denmark,1,Government Administration,1487,7.9,18895
+2026-11,DK,Denmark,2,Retail Groceries,1280,6.8,18895
+2026-11,DK,Denmark,3,Retail,1012,5.4,18895
+2026-11,DK,Denmark,4,IT Services and IT Consulting,873,4.6,18895
+2026-11,DK,Denmark,5,Software Development,827,4.4,18895
+2026-11,DK,Denmark,6,Armed Forces,778,4.1,18895
+2026-11,DK,Denmark,7,Hospitals and Health Care,573,3.0,18895
+2026-11,DK,Denmark,8,"Government Administration, Hospitals and Health Care, and IT Services and IT Consulting",430,2.3,18895
+2026-11,DK,Denmark,9,Pharmaceutical Manufacturing,405,2.1,18895
+2026-11,DK,Denmark,10,Industrial Machinery Manufacturing,299,1.6,18895
+2026-11,PK,Pakistan,1,IT Services and IT Consulting,2438,15.9,15366
+2026-11,PK,Pakistan,2,Software Development,1216,7.9,15366
+2026-11,PK,Pakistan,3,Staffing and Recruiting,705,4.6,15366
+2026-11,PK,Pakistan,4,Business Consulting and Services,653,4.2,15366
+2026-11,PK,Pakistan,5,Real Estate,544,3.5,15366
+2026-11,PK,Pakistan,6,"Technology, Information and Internet",524,3.4,15366
+2026-11,PK,Pakistan,7,Marketing Services,499,3.2,15366
+2026-11,PK,Pakistan,8,"Transportation, Logistics, Supply Chain and Storage",352,2.3,15366
+2026-11,PK,Pakistan,9,Outsourcing and Offshoring Consulting,348,2.3,15366
+2026-11,PK,Pakistan,10,Advertising Services,305,2.0,15366
+2026-11,IL,Israel,1,Software Development,2364,14.1,16818
+2026-11,IL,Israel,2,IT Services and IT Consulting,1268,7.5,16818
+2026-11,IL,Israel,3,"Technology, Information and Internet",930,5.5,16818
+2026-11,IL,Israel,4,Defense and Space Manufacturing,885,5.3,16818
+2026-11,IL,Israel,5,Human Resources Services,881,5.2,16818
+2026-11,IL,Israel,6,Computer and Network Security,630,3.7,16818
+2026-11,IL,Israel,7,Financial Services,501,3.0,16818
+2026-11,IL,Israel,8,Computer Hardware Manufacturing,460,2.7,16818
+2026-11,IL,Israel,9,Business Consulting and Services,348,2.1,16818
+2026-11,IL,Israel,10,Semiconductor Manufacturing,326,1.9,16818
+2026-11,RO,Romania,1,IT Services and IT Consulting,2907,18.1,16047
+2026-11,RO,Romania,2,Software Development,1142,7.1,16047
+2026-11,RO,Romania,3,"Technology, Information and Internet, Software Development, and IT Services and IT Consulting",925,5.8,16047
+2026-11,RO,Romania,4,Human Resources Services,556,3.5,16047
+2026-11,RO,Romania,5,Business Consulting and Services,509,3.2,16047
+2026-11,RO,Romania,6,"Technology, Information and Internet",459,2.9,16047
+2026-11,RO,Romania,7,Financial Services,423,2.6,16047
+2026-11,RO,Romania,8,Pharmaceutical Manufacturing,417,2.6,16047
+2026-11,RO,Romania,9,Retail,341,2.1,16047
+2026-11,RO,Romania,10,"Appliances, Electrical, and Electronics Manufacturing",322,2.0,16047
+2026-11,TH,Thailand,1,Hospitality,1190,8.0,14836
+2026-11,TH,Thailand,2,Software Development,940,6.3,14836
+2026-11,TH,Thailand,3,IT Services and IT Consulting,796,5.4,14836
+2026-11,TH,Thailand,4,"Technology, Information and Internet",767,5.2,14836
+2026-11,TH,Thailand,5,Financial Services,484,3.3,14836
+2026-11,TH,Thailand,6,Business Consulting and Services,435,2.9,14836
+2026-11,TH,Thailand,7,Staffing and Recruiting,419,2.8,14836
+2026-11,TH,Thailand,8,Retail,397,2.7,14836
+2026-11,TH,Thailand,9,Education,387,2.6,14836
+2026-11,TH,Thailand,10,"Appliances, Electrical, and Electronics Manufacturing",301,2.0,14836

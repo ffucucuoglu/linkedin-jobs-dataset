@@ -1,0 +1,616 @@
+month,country_code,country,rank,company,industry,postings,distinct_roles
+2026-11,US,United States,1,Walmart,Retail,38159,32654
+2026-11,US,United States,2,Domino's,Software Development and IT Services and IT Consulting,45176,20683
+2026-11,US,United States,3,Deloitte,"Accounting, IT Services and IT Consulting, and Business Consulting and Services",20921,20216
+2026-11,US,United States,4,Positive Behavior Supports Corp.,Health and Human Services,17507,17345
+2026-11,US,United States,5,Allied Universal,Professional Services,23901,17302
+2026-11,US,United States,6,Advance Auto Parts,Motor Vehicle Manufacturing and Retail,16060,14710
+2026-11,US,United States,7,EY,Professional Services,14643,14334
+2026-11,US,United States,8,Intuit,Software Development,14827,13469
+2026-11,US,United States,9,PwC,"Accounting, Financial Services, and Business Consulting and Services",14409,13048
+2026-11,US,United States,10,Walgreens,Retail Pharmacies,16005,10519
+2026-11,US,United States,11,CVS Health,Hospitals and Health Care,16191,9386
+2026-11,US,United States,12,Jackson Hewitt Tax Service Inc.,Financial Services,17054,8401
+2026-11,US,United States,13,Lockheed Martin,Defense and Space Manufacturing,31546,8216
+2026-11,US,United States,14,Dollar Tree Stores,Retail,13842,8097
+2026-11,US,United States,15,"Lowe's Companies, Inc.",Retail,11403,8029
+2026-11,DE,Germany,1,ALDI Nord Group,Retail,14982,6038
+2026-11,DE,Germany,2,EDUVIA Bildungsakademie GmbH,Education Administration Programs,15108,5102
+2026-11,DE,Germany,3,Deutsche Bahn,Rail Transportation,3754,3435
+2026-11,DE,Germany,4,adesso SE,IT Services and IT Consulting,2523,2505
+2026-11,DE,Germany,5,Lidl in Germany,"Retail, Food and Beverage Services, and Retail Groceries",3195,2334
+2026-11,DE,Germany,6,PwC Deutschland,Accounting and Legal Services,2332,2324
+2026-11,DE,Germany,7,Deloitte,Business Consulting and Services,1619,1619
+2026-11,DE,Germany,8,REWE,Retail,1979,1507
+2026-11,DE,Germany,9,Alloheim Senioren-Residenzen SE,Hospitals and Health Care,2171,1426
+2026-11,DE,Germany,10,adesso business consulting AG,Business Consulting and Services,1396,1393
+2026-11,DE,Germany,11,Amadeus Fire,Industrial Machinery Manufacturing,1460,1390
+2026-11,DE,Germany,12,TEDi,Retail,2327,1287
+2026-11,DE,Germany,13,MOD education,Advertising Services,1962,1242
+2026-11,DE,Germany,14,R+V Versicherung,Insurance,1383,1213
+2026-11,DE,Germany,15,Heinrich Schmid,Construction,2382,1202
+2026-11,GB,United Kingdom,1,Tesco,Retail,5034,2942
+2026-11,GB,United Kingdom,2,Next,Retail,2503,2479
+2026-11,GB,United Kingdom,3,Mitchells & Butlers PLC,Hospitality,3346,2318
+2026-11,GB,United Kingdom,4,Jumpstart,"Technology, Information and Internet and Consumer Services",2181,2103
+2026-11,GB,United Kingdom,5,WSP in the UK & Ireland,Professional Services,1640,1555
+2026-11,GB,United Kingdom,6,Marks and Spencer,Retail,4998,1479
+2026-11,GB,United Kingdom,7,OCS,Facilities Services,2794,1317
+2026-11,GB,United Kingdom,8,ACCA Careers,Accounting,1875,1295
+2026-11,GB,United Kingdom,9,Arup,Design Services and Civil Engineering,1531,1193
+2026-11,GB,United Kingdom,10,NHS Scotland,Hospitals and Health Care,1233,1164
+2026-11,GB,United Kingdom,11,Mitie Cleaning & Hygiene Services,Facilities Services,1452,1098
+2026-11,GB,United Kingdom,12,Sainsbury's,Retail,2761,1092
+2026-11,GB,United Kingdom,13,Barchester Healthcare,Hospitals and Health Care,1516,1088
+2026-11,GB,United Kingdom,14,Morrisons,Retail,1447,1063
+2026-11,GB,United Kingdom,15,Mott MacDonald,Civil Engineering,1018,956
+2026-11,IN,India,1,Ujjivan Small Finance Bank,Banking,8867,6073
+2026-11,IN,India,2,EY,Professional Services,5965,4275
+2026-11,IN,India,3,Bajaj Finserv,Financial Services,4002,2475
+2026-11,IN,India,4,Deloitte,Business Consulting and Services,1704,1603
+2026-11,IN,India,5,Accenture in India,IT Services and IT Consulting,6711,1128
+2026-11,IN,India,6,IBM,IT Services and IT Consulting,5357,1088
+2026-11,IN,India,7,Amazon,Software Development,1446,1033
+2026-11,IN,India,8,Weekday AI (YC W21),IT Services and IT Consulting,1112,998
+2026-11,IN,India,9,Citi,"Banking, Financial Services, and Investment Banking",1353,989
+2026-11,IN,India,10,PlanetSpark,Education,960,938
+2026-11,IN,India,11,Wipro,IT Services and IT Consulting,3497,919
+2026-11,IN,India,12,PwC Acceleration Center India,Professional Services,987,862
+2026-11,IN,India,13,"Hakkōda, an IBM Company",Business Consulting and Services,4245,800
+2026-11,IN,India,14,JLL,Real Estate,1021,783
+2026-11,IN,India,15,Larsen & Toubro,Executive Offices,1044,733
+2026-11,FR,France,1,Free-Work,"Technology, Information and Internet",3951,3830
+2026-11,FR,France,2,Wink,Software Development,7730,3147
+2026-11,FR,France,3,megAgence,Real Estate,2397,2313
+2026-11,FR,France,4,Avenir Rénovations,Construction,2770,2259
+2026-11,FR,France,5,L'Usine Nouvelle,Newspaper Publishing,2431,1890
+2026-11,FR,France,6,O2 Care Services,Individual and Family Services,2478,1879
+2026-11,FR,France,7,Thales,IT Services and IT Consulting,1876,1786
+2026-11,FR,France,8,Coopérative U,Retail,1684,1529
+2026-11,FR,France,9,Avenir Bizness,Construction,1932,1483
+2026-11,FR,France,10,Bras Droit des Dirigeants,Business Consulting and Services,1267,1264
+2026-11,FR,France,11,VINCI Energies,Information Technology & Services,1392,1211
+2026-11,FR,France,12,Article 1,Primary and Secondary Education,1019,974
+2026-11,FR,France,13,Pestaly,"Individual and Family Services, Business Consulting and Services, and Environmental Services",1005,969
+2026-11,FR,France,14,Talia.fr,Higher Education,924,914
+2026-11,FR,France,15,OptimHome Immobilier,Real Estate,1338,860
+2026-11,CA,Canada,1,Walmart Canada,"Retail, Manufacturing, and Retail Groceries",7796,4942
+2026-11,CA,Canada,2,Loblaw Companies Limited,Retail,5625,3523
+2026-11,CA,Canada,3,Dollarama,Retail,5155,1707
+2026-11,CA,Canada,4,KPMG Canada,Financial Services,1797,1649
+2026-11,CA,Canada,5,WSP in Canada,Professional Services,1923,1439
+2026-11,CA,Canada,6,Desjardins,Banking,1607,1392
+2026-11,CA,Canada,7,RBC,Banking and Financial Services,1392,1290
+2026-11,CA,Canada,8,The Home Depot Canada,Retail,1714,1284
+2026-11,CA,Canada,9,TD,Banking,1401,1163
+2026-11,CA,Canada,10,Shoppers Drug Mart,Retail,1621,1160
+2026-11,CA,Canada,11,Alberta Health Services,Hospitals and Health Care,2856,1108
+2026-11,CA,Canada,12,Scotiabank,Banking,1136,1089
+2026-11,CA,Canada,13,National Bank of Canada,Banking,1176,994
+2026-11,CA,Canada,14,Compass Group Canada,Food and Beverage Services,1400,914
+2026-11,CA,Canada,15,CIBC,Banking,1039,908
+2026-11,BR,Brazil,1,BairesDev,IT Services and IT Consulting,3097,2176
+2026-11,BR,Brazil,2,abler Vagas,"Technology, Information and Internet",2381,2136
+2026-11,BR,Brazil,3,GPA,Retail,2093,2019
+2026-11,BR,Brazil,4,RD Saúde,Retail,1738,1670
+2026-11,BR,Brazil,5,Magalu,Retail,1630,1422
+2026-11,BR,Brazil,6,Smart Fit,Public Health,1483,1377
+2026-11,BR,Brazil,7,Lojas Renner S.A.,Retail,1148,1098
+2026-11,BR,Brazil,8,Grupo DPSP,Retail,1015,1012
+2026-11,BR,Brazil,9,Ads,Wholesale Import and Export,1635,888
+2026-11,BR,Brazil,10,MBRF,Food and Beverage Services,938,876
+2026-11,BR,Brazil,11,Empresa Confidencial,Strategic Management Services,1008,789
+2026-11,BR,Brazil,12,AgileEngine,IT Services and IT Consulting,1064,754
+2026-11,BR,Brazil,13,Jurídico Vagas,IT Services and IT Consulting,1498,750
+2026-11,BR,Brazil,14,Rede D'Or,Wellness and Fitness Services,781,743
+2026-11,BR,Brazil,15,Sicredi,Financial Services,724,712
+2026-11,CN,China,1,台达电子企业管理(上海)有限公司,Insurance,6227,3540
+2026-11,CN,China,2,上海盒马网络科技有限公司普陀分公司,Restaurants,1497,620
+2026-11,CN,China,3,平安健康保险股份有限公司,Insurance,854,552
+2026-11,CN,China,4,北京掌上先机网络科技有限公司,"Technology, Information and Internet",1204,516
+2026-11,CN,China,5,Sanofi,Pharmaceutical Manufacturing,795,438
+2026-11,CN,China,6,Novartis,Pharmaceutical Manufacturing,717,426
+2026-11,CN,China,7,IHG Hotels & Resorts,Hospitality,410,405
+2026-11,CN,China,8,TCL.Online Services Incorporated,Outsourcing/Offshoring,3420,396
+2026-11,CN,China,9,Pfizer,Pharmaceutical Manufacturing,446,381
+2026-11,CN,China,10,Syntronic - A Global Design House,Telecommunications,853,379
+2026-11,CN,China,11,中国集团,Consumer Services,939,369
+2026-11,CN,China,12,Schneider Electric,Automation Machinery Manufacturing,480,356
+2026-11,CN,China,13,UNISOC,Semiconductors,833,347
+2026-11,CN,China,14,中国平安人寿保险股份有限公司,Insurance,684,342
+2026-11,CN,China,15,AstraZeneca,Pharmaceutical Manufacturing,362,314
+2026-11,NL,Netherlands,1,OverheidZZP,Government Administration and Government Relations Services,3084,2904
+2026-11,NL,Netherlands,2,Docentenmarktplaats.nl,Education Administration Programs,3837,2638
+2026-11,NL,Netherlands,3,Booston.io,Software Development,7340,1769
+2026-11,NL,Netherlands,4,Continu Professionals,Engineering Services,1766,1731
+2026-11,NL,Netherlands,5,All About Work,Consumer Services,1625,1545
+2026-11,NL,Netherlands,6,Action,Retail,1487,1042
+2026-11,NL,Netherlands,7,Jumbo,Manufacturing,1109,829
+2026-11,NL,Netherlands,8,Vermaat,Caterers,1230,813
+2026-11,NL,Netherlands,9,Picnic Technologies,Retail,1819,783
+2026-11,NL,Netherlands,10,Flink,Software Development,883,715
+2026-11,NL,Netherlands,11,Zorg+Welzijn,Internet Publishing,679,614
+2026-11,NL,Netherlands,12,Lidl Nederland,"Manufacturing, Retail, and Retail Groceries",659,607
+2026-11,NL,Netherlands,13,Jumbo Supermarkten,"Retail Groceries, Retail, and Food and Beverage Services",677,596
+2026-11,NL,Netherlands,14,Deloitte,Business Consulting and Services,748,577
+2026-11,NL,Netherlands,15,Dosign,Engineering Services,661,528
+2026-11,AU,Australia,1,Woolworths Group,Retail,1793,1166
+2026-11,AU,Australia,2,Queensland Government,Government Administration,759,727
+2026-11,AU,Australia,3,The Reject Shop,Retail,604,603
+2026-11,AU,Australia,4,Mackay Hospital and Health Service,Hospitals and Health Care,582,573
+2026-11,AU,Australia,5,"Department for Education, South Australia",Government Administration,609,567
+2026-11,AU,Australia,6,Ethos,"Technology, Information and Internet",458,450
+2026-11,AU,Australia,7,Alignerr,"Technology, Information and Internet",1583,448
+2026-11,AU,Australia,8,Ramsay Health Care,Hospitals and Health Care,473,380
+2026-11,AU,Australia,9,Brisbane Catholic Education,Education Administration Programs,380,376
+2026-11,AU,Australia,10,Accor,Hospitality,3970,360
+2026-11,AU,Australia,11,Commonwealth Bank,Financial Services,485,353
+2026-11,AU,Australia,12,Outlier,"Technology, Information and Internet",357,351
+2026-11,AU,Australia,13,Downer,Facilities Services,374,338
+2026-11,AU,Australia,14,"Department of Education, Western Australia",Education Administration Programs,551,326
+2026-11,AU,Australia,15,Guzman y Gomez Mexican Kitchen,Restaurants,372,316
+2026-11,ES,Spain,1,Avenir Rénovations,Construction and Building Construction,1842,1573
+2026-11,ES,Spain,2,Empleo JCyL - Servicio Público de Empleo de Castilla y Léon (ECYL),Consumer Services,784,781
+2026-11,ES,Spain,3,Barcelo Hotel Group,Hospitality,503,460
+2026-11,ES,Spain,4,Robert Walters,Law Practice,553,411
+2026-11,ES,Spain,5,Grupo TECDATA Engineering,IT Services and IT Consulting,432,393
+2026-11,ES,Spain,6,Empresa Confidencial,Engineering Services,609,369
+2026-11,ES,Spain,7,Hospitaliti,Hospitality,577,347
+2026-11,ES,Spain,8,Kämpe,"Technology, Information and Internet",494,343
+2026-11,ES,Spain,9,BETWEEN Group,IT Services and IT Consulting,376,340
+2026-11,ES,Spain,10,NTT DATA Europe & Latam,IT Services and IT Consulting,322,320
+2026-11,ES,Spain,11,Randstad España,Manufacturing,418,311
+2026-11,ES,Spain,12,The Adecco Group,Industrial Machinery Manufacturing,323,285
+2026-11,ES,Spain,13,Indra Group,Defense and Space Manufacturing,305,281
+2026-11,ES,Spain,14,LHH,Food and Beverage Manufacturing,277,261
+2026-11,ES,Spain,15,MANGO,Retail Apparel and Fashion,468,256
+2026-11,IT,Italy,1,Dipartimento della Funzione Pubblica,Government Administration,3518,3473
+2026-11,IT,Italy,2,Adecco,Manufacturing,2194,1978
+2026-11,IT,Italy,3,LOA MARKETING,Marketing Services and Media and Telecommunications,1386,1192
+2026-11,IT,Italy,4,HOSTESS.IT,Events Services,1053,1007
+2026-11,IT,Italy,5,Archimede - Agenzia per il lavoro -filiale di Udine,Research Services,1713,952
+2026-11,IT,Italy,6,Grafton Recruitment,Retail Apparel and Fashion,1038,874
+2026-11,IT,Italy,7,Agenzia regionale per il lavoro Emilia-Romagna,Utilities,942,843
+2026-11,IT,Italy,8,agap2 Italia,IT Services and IT Consulting and Industrial Machinery Manufacturing,859,758
+2026-11,IT,Italy,9,Gi Group,"Transportation, Logistics, Supply Chain and Storage",850,735
+2026-11,IT,Italy,10,Hospitaliti,Hospitality,1008,628
+2026-11,IT,Italy,11,Randstad Italia,Business Consulting and Services,593,562
+2026-11,IT,Italy,12,Euspert,"Technology, Information and Internet",488,482
+2026-11,IT,Italy,13,Team opportunity,IT Services and IT Consulting,462,427
+2026-11,IT,Italy,14,CPM Italy,"Marketing Services, Consumer Goods, and Tobacco",493,401
+2026-11,IT,Italy,15,Openjobmetis SpA,"Water, Waste, Steam, and Air Conditioning Services",406,396
+2026-11,MX,Mexico,1,BairesDev,IT Services and IT Consulting,1709,1087
+2026-11,MX,Mexico,2,Bluelight,Software Development,1639,1000
+2026-11,MX,Mexico,3,AgileEngine,IT Services and IT Consulting,1241,992
+2026-11,MX,Mexico,4,ALTEN Mexico,IT Services and IT Consulting,1071,945
+2026-11,MX,Mexico,5,Salud Digna,Hospitals and Health Care,908,841
+2026-11,MX,Mexico,6,DaCodes.,IT Services and IT Consulting,753,686
+2026-11,MX,Mexico,7,Resolv Global,Outsourcing and Offshoring Consulting,697,657
+2026-11,MX,Mexico,8,Profuturo,Financial Services,657,628
+2026-11,MX,Mexico,9,Empresa Confidencial,Construction,643,612
+2026-11,MX,Mexico,10,Coppel,Wholesale and Retail,638,600
+2026-11,MX,Mexico,11,Lottus Education,Higher Education,561,516
+2026-11,MX,Mexico,12,Farmacias Benavides,Pharmaceutical Manufacturing,576,507
+2026-11,MX,Mexico,13,Sanborns,Warehousing and Storage,587,495
+2026-11,MX,Mexico,14,Efectivale,Telephone Call Centers,580,483
+2026-11,MX,Mexico,15,La Casa de Toño,Food and Beverage Services,646,481
+2026-11,PH,Philippines,1,Cyberbacker Careers,Business Consulting and Services,1268,827
+2026-11,PH,Philippines,2,RemoteVA,Outsourcing and Offshoring Consulting,734,701
+2026-11,PH,Philippines,3,Metacom Careers,Outsourcing and Offshoring Consulting and Telephone Call Centers,879,671
+2026-11,PH,Philippines,4,Cloudstaff,Outsourcing and Offshoring Consulting,671,646
+2026-11,PH,Philippines,5,MicroSourcing,Outsourcing and Offshoring Consulting,629,559
+2026-11,PH,Philippines,6,Recruitify_HR,Outsourcing and Offshoring Consulting and Telephone Call Centers,1142,530
+2026-11,PH,Philippines,7,Altametrics,Software Development,412,395
+2026-11,PH,Philippines,8,Lennor Group,Business Consulting and Services,393,389
+2026-11,PH,Philippines,9,RCBC,Banking,738,345
+2026-11,PH,Philippines,10,Sleek,Accounting,338,330
+2026-11,PH,Philippines,11,iScale Solutions,IT Services and IT Consulting,330,315
+2026-11,PH,Philippines,12,Accenture in the Philippines,Business Consulting and Services,374,310
+2026-11,PH,Philippines,13,Intelligent Technical Solutions,Computer and Network Security,319,309
+2026-11,PH,Philippines,14,Ethos,Engineering Services,306,306
+2026-11,PH,Philippines,15,St Trinity Property Group,Real Estate,319,303
+2026-11,AE,United Arab Emirates,1,Ethos,"Technology, Information and Internet",288,285
+2026-11,AE,United Arab Emirates,2,GEMS Education,Retail,413,265
+2026-11,AE,United Arab Emirates,3,Al-Futtaim,Retail,268,264
+2026-11,AE,United Arab Emirates,4,AECOM,"Architecture and Planning, Civil Engineering, and Construction",464,241
+2026-11,AE,United Arab Emirates,5,Hilton,Hospitality,416,228
+2026-11,AE,United Arab Emirates,6,Confidential,IT Services and IT Consulting,225,214
+2026-11,AE,United Arab Emirates,7,Wynn Al Marjan Island,Hospitality,199,199
+2026-11,AE,United Arab Emirates,8,Jumeirah,Hospitality,220,196
+2026-11,AE,United Arab Emirates,9,Parsons Corporation,Civil Engineering,251,196
+2026-11,AE,United Arab Emirates,10,EDGE,Defense and Space Manufacturing,179,171
+2026-11,AE,United Arab Emirates,11,Astra ProMed,Hospitals and Health Care,194,169
+2026-11,AE,United Arab Emirates,12,Dicetek LLC,IT Services and IT Consulting,172,161
+2026-11,AE,United Arab Emirates,13,Dubai Careers - A Smart Dubai Initiative,Government Administration,162,159
+2026-11,AE,United Arab Emirates,14,Confidentiel,Individual and Family Services,154,146
+2026-11,AE,United Arab Emirates,15,Property Shop Investment LLC (PSI),Real Estate,140,135
+2026-11,PL,Poland,1,Sii Poland,IT Services and IT Consulting,8930,2544
+2026-11,PL,Poland,2,Praca.pl,"Technology, Information and Internet",2409,2310
+2026-11,PL,Poland,3,EY,Professional Services,562,518
+2026-11,PL,Poland,4,ipracujzdalnie.pl,Consumer Services and Business Consulting and Services,424,423
+2026-11,PL,Poland,5,Stokrotka Sp. z o.o.,Retail,576,418
+2026-11,PL,Poland,6,Deloitte,Business Consulting and Services,375,375
+2026-11,PL,Poland,7,Luxoft,IT Services and IT Consulting,685,330
+2026-11,PL,Poland,8,ABB,Automation Machinery Manufacturing,1083,259
+2026-11,PL,Poland,9,Astek,IT Services and IT Consulting,271,257
+2026-11,PL,Poland,10,Concentrix,IT Services and IT Consulting,291,250
+2026-11,PL,Poland,11,AgileEngine,IT Services and IT Consulting,269,216
+2026-11,PL,Poland,12,PKO Bank Polski,Banking,277,213
+2026-11,PL,Poland,13,GlobalLogic,Software Development,175,171
+2026-11,PL,Poland,14,emagine,IT Services and IT Consulting,175,170
+2026-11,PL,Poland,15,"Netto Polska, Salling Group",Retail,208,167
+2026-11,SE,Sweden,1,Göteborgs Stad,Government Administration,1453,817
+2026-11,SE,Sweden,2,Region Stockholm,Government Administration,621,594
+2026-11,SE,Sweden,3,Saab,"Defense and Space Manufacturing, Security and Investigations, and IT Services and IT Consulting",530,501
+2026-11,SE,Sweden,4,Försäkringskassan,Government Administration,467,446
+2026-11,SE,Sweden,5,Stockholms stad,Government Administration,432,428
+2026-11,SE,Sweden,6,Region Skåne,Hospitals and Health Care and Medical Practices,408,388
+2026-11,SE,Sweden,7,Västra Götalandsregionen,Government Administration,369,326
+2026-11,SE,Sweden,8,Kriminalvården,Government Administration,507,260
+2026-11,SE,Sweden,9,Swedish Police Authority,Law Enforcement,258,254
+2026-11,SE,Sweden,10,Swedish Armed Forces,Armed Forces,255,250
+2026-11,SE,Sweden,11,Region Östergötland,Hospitals and Health Care,245,223
+2026-11,SE,Sweden,12,AFRY,Mechanical Or Industrial Engineering,260,219
+2026-11,SE,Sweden,13,Vattenfall,Utilities,215,215
+2026-11,SE,Sweden,14,Förartjänst,Transportation/Trucking/Railroad,227,206
+2026-11,SE,Sweden,15,Allakando,Education Administration Programs,211,199
+2026-11,CO,Colombia,1,Job&Talent Colombia,"Appliances, Electrical, and Electronics Manufacturing, Food and Beverage Manufacturing, and Automation Machinery Manufacturing",2131,1880
+2026-11,CO,Colombia,2,BairesDev,IT Services and IT Consulting,1658,1054
+2026-11,CO,Colombia,3,AgileEngine,IT Services and IT Consulting,837,556
+2026-11,CO,Colombia,4,GCO,"Accounting, Banking, and Financial Services",437,395
+2026-11,CO,Colombia,5,Zentria,"Alternative Medicine, Wellness and Fitness Services, and Hospitals and Health Care",310,305
+2026-11,CO,Colombia,6,Sodimac Colombia,"Market Research, Advertising Services, and Consumer Services",300,296
+2026-11,CO,Colombia,7,Empresa Confidencial,Entertainment Providers,325,292
+2026-11,CO,Colombia,8,Conconcreto,Construction,315,290
+2026-11,CO,Colombia,9,Salesland,Advertising Services,316,244
+2026-11,CO,Colombia,10,Gente Útil S.A.,"Technology, Information and Internet",302,240
+2026-11,CO,Colombia,11,Mibanco Colombia,"Accounting, Banking, and Financial Services",218,201
+2026-11,CO,Colombia,12,Seguros SURA,Executive Offices,198,196
+2026-11,CO,Colombia,13,Viva 1A IPS,"Alternative Medicine, Wellness and Fitness Services, and Hospitals and Health Care",210,195
+2026-11,CO,Colombia,14,GOLD RH,Consumer Services,196,192
+2026-11,CO,Colombia,15,Colombiana de Comercio / Corbeta / Alkosto S.A,"Retail Office Equipment, Transportation, Logistics, Supply Chain and Storage, and Freight and Package Transportation",191,191
+2026-11,CH,Switzerland,1,Coop,Retail,1420,798
+2026-11,CH,Switzerland,2,Mach Karriere als Mensch_Faire une carrière empreinte d'humanité_Fai una carriera piena di umanità,Higher Education,318,313
+2026-11,CH,Switzerland,3,Bundesverwaltung,Government Administration,275,268
+2026-11,CH,Switzerland,4,Equal.Jobs,"Technology, Information and Internet",285,263
+2026-11,CH,Switzerland,5,Volg Konsumwaren AG,Retail,308,257
+2026-11,CH,Switzerland,6,Kanton Bern,Software Development,289,248
+2026-11,CH,Switzerland,7,Holcim Latinoamérica,Construction,204,200
+2026-11,CH,Switzerland,8,Vlada Republike Slovenije,Government Administration,204,200
+2026-11,CH,Switzerland,9,AfterQuery,Software Development,179,179
+2026-11,CH,Switzerland,10,SBB CFF FFS,Truck Transportation,191,177
+2026-11,CH,Switzerland,11,Lonza,Pharmaceutical Manufacturing,179,176
+2026-11,CH,Switzerland,12,Twine,"Movies, Videos, and Sound",254,173
+2026-11,CH,Switzerland,13,Manor AG,Retail,181,168
+2026-11,CH,Switzerland,14,Roche,"Pharmaceutical Manufacturing, Biotechnology Research, and Medical Equipment Manufacturing",168,165
+2026-11,CH,Switzerland,15,Physioswiss,Medical Practices,168,162
+2026-11,BE,Belgium,1,Avenir Rénovations,Construction,493,434
+2026-11,BE,Belgium,2,Korian Belgium,Hospitals and Health Care,437,378
+2026-11,BE,Belgium,3,MediNation.be,Internet Publishing,398,335
+2026-11,BE,Belgium,4,EngiFlex,IT Services and IT Consulting,302,299
+2026-11,BE,Belgium,5,i-mens,Civic and Social Organizations,346,255
+2026-11,BE,Belgium,6,Verisure,Manufacturing,248,220
+2026-11,BE,Belgium,7,Robert Walters,Wholesale Food and Beverage,276,203
+2026-11,BE,Belgium,8,Keystone Solutions,Information Technology & Services,271,198
+2026-11,BE,Belgium,9,AfterQuery,Software Development,193,193
+2026-11,BE,Belgium,10,JYSK,Software Development and IT Services and IT Consulting,201,190
+2026-11,BE,Belgium,11,OneSource Consulting,IT Services and IT Consulting and Information Services,177,166
+2026-11,BE,Belgium,12,H&M,Retail,200,162
+2026-11,BE,Belgium,13,ZAS - Ziekenhuis aan de Stroom,Hospitals and Health Care,172,161
+2026-11,BE,Belgium,14,Moore Belgium,Business Consulting and Services,142,138
+2026-11,BE,Belgium,15,In4Matic,IT Services and IT Consulting,134,128
+2026-11,SG,Singapore,1,Ethos,"Technology, Information and Internet",600,580
+2026-11,SG,Singapore,2,Micron Technology,"Computer Hardware Manufacturing, Appliances, Electrical, and Electronics Manufacturing, and Semiconductor Manufacturing",407,363
+2026-11,SG,Singapore,3,NUHS@Home,Hospitals and Health Care,346,323
+2026-11,SG,Singapore,4,OCBC,Banking,308,304
+2026-11,SG,Singapore,5,TikTok,Entertainment Providers,309,294
+2026-11,SG,Singapore,6,National University of Singapore,"Higher Education, Education Administration Programs, and Strategic Management Services",286,264
+2026-11,SG,Singapore,7,UOB,Banking,247,233
+2026-11,SG,Singapore,8,Nanyang Technological University Singapore,Higher Education,258,231
+2026-11,SG,Singapore,9,Randstad Singapore,Consumer Services,273,229
+2026-11,SG,Singapore,10,ACCA Careers,Insurance,261,217
+2026-11,SG,Singapore,11,Applied Materials South East Asia,"Appliances, Electrical, and Electronics Manufacturing, Nanotechnology Research, and Semiconductor Manufacturing",370,203
+2026-11,SG,Singapore,12,ByteDance,"Technology, Information and Internet",187,182
+2026-11,SG,Singapore,13,AfterQuery,Software Development,177,177
+2026-11,SG,Singapore,14,GovTech Singapore,"Construction, Software Development, and IT Services and IT Consulting",183,175
+2026-11,SG,Singapore,15,Twine,Marketing Services,257,175
+2026-11,PT,Portugal,1,Savior Artigos Texteis Lda,Textile Manufacturing,920,596
+2026-11,PT,Portugal,2,INTELCIA,Outsourcing and Offshoring Consulting,584,502
+2026-11,PT,Portugal,3,Decskill,IT Services and IT Consulting,495,387
+2026-11,PT,Portugal,4,Grupo Serlima,Packaging and Containers Manufacturing,401,376
+2026-11,PT,Portugal,5,PrimeIT,IT Services and IT Consulting,470,350
+2026-11,PT,Portugal,6,Wondercom,IT Services and IT Consulting,313,311
+2026-11,PT,Portugal,7,Inetum,IT Services and IT Consulting,273,250
+2026-11,PT,Portugal,8,Delnext,"Transportation, Logistics, Supply Chain and Storage",227,219
+2026-11,PT,Portugal,9,AfterQuery,Software Development,214,213
+2026-11,PT,Portugal,10,KCS iT,IT Services and IT Consulting,229,204
+2026-11,PT,Portugal,11,Adentis Portugal,IT Services and IT Consulting,210,197
+2026-11,PT,Portugal,12,Aubay Portugal,IT Services and IT Consulting,210,186
+2026-11,PT,Portugal,13,Agência DL,Events Services,202,185
+2026-11,PT,Portugal,14,Affinity,IT Services and IT Consulting,211,182
+2026-11,PT,Portugal,15,Adecco Permanent Recruitment,"Services for Renewable Energy, Electric Power Generation, and Electric Power Transmission, Control, and Distribution",189,180
+2026-11,PE,Peru,1,Partner Service,Telecommunications,1500,1095
+2026-11,PE,Peru,2,GEA Perú,Telecommunications,1469,802
+2026-11,PE,Peru,3,BairesDev,IT Services and IT Consulting,997,612
+2026-11,PE,Peru,4,Covisian,Software Development,1587,518
+2026-11,PE,Peru,5,Grupo Falabella,Consumer Services,737,460
+2026-11,PE,Peru,6,Sodexo,Facilities Services,534,442
+2026-11,PE,Peru,7,Netcall Group,Outsourcing and Offshoring Consulting,318,272
+2026-11,PE,Peru,8,apparka,Real Estate,311,257
+2026-11,PE,Peru,9,SEF Perú Holding,Financial Services,528,242
+2026-11,PE,Peru,10,EntelConnect,IT Services and IT Consulting,552,229
+2026-11,PE,Peru,11,AfterQuery,Software Development,215,214
+2026-11,PE,Peru,12,Compartamos Banco Perú,Financial Services,246,209
+2026-11,PE,Peru,13,Grupo San Pablo,Hospitals and Health Care,228,206
+2026-11,PE,Peru,14,Recsa Perú,Commercial and Service Industry Machinery Manufacturing,190,185
+2026-11,PE,Peru,15,Universia Perú,Higher Education,182,173
+2026-11,IE,Ireland,1,Health Service Executive,Hospitals and Health Care,296,296
+2026-11,IE,Ireland,2,John Sisk & Son Ltd,Construction,247,232
+2026-11,IE,Ireland,3,Tesco Ireland,Retail,304,221
+2026-11,IE,Ireland,4,Archer Recruitment,Professional Services and Banking,294,202
+2026-11,IE,Ireland,5,AfterQuery,Software Development,203,193
+2026-11,IE,Ireland,6,Morgan McKinley,"Transportation, Logistics, Supply Chain and Storage",199,189
+2026-11,IE,Ireland,7,Centra,Retail,631,180
+2026-11,IE,Ireland,8,Next,Retail,173,169
+2026-11,IE,Ireland,9,English 1,"Education, Performing Arts, and Education Administration Programs",366,158
+2026-11,IE,Ireland,10,Applegreen,Retail,189,157
+2026-11,IE,Ireland,11,Sigmar Recruitment,Financial Services,175,153
+2026-11,IE,Ireland,12,Arup,"Renewable Energy Semiconductor Manufacturing, Appliances, Electrical, and Electronics Manufacturing, and Architecture and Planning",192,144
+2026-11,IE,Ireland,13,Global Professional Consultants,Construction and Civil Engineering,212,141
+2026-11,IE,Ireland,14,Barden | B Corp,Biotechnology Research and Pharmaceutical Manufacturing,158,130
+2026-11,IE,Ireland,15,NHS Ayrshire & Arran,Hospitals and Health Care,152,130
+2026-11,JP,Japan,1,Aquent,"Manufacturing, Motor Vehicle Manufacturing, and Vehicle Repair and Maintenance",968,968
+2026-11,JP,Japan,2,（株）日本ケイテム,"Appliances, Electrical, and Electronics Manufacturing",822,804
+2026-11,JP,Japan,3,Rakuten,Software Development,729,729
+2026-11,JP,Japan,4,Linkard Inc.,Business Consulting and Services,441,441
+2026-11,JP,Japan,5,PwC Japan,Business Consulting and Services,361,361
+2026-11,JP,Japan,6,Randstad Japan,Medical Equipment Manufacturing and Pharmaceutical Manufacturing,357,349
+2026-11,JP,Japan,7,Amazon,Software Development,308,271
+2026-11,JP,Japan,8,Mitsubishi Heavy Industries,Industrial Machinery Manufacturing,284,269
+2026-11,JP,Japan,9,G Talent,"Software Development, IT Services and IT Consulting, and Computer Networking Products",279,247
+2026-11,JP,Japan,10,フジアルテ株式会社,Temporary Help Services,222,222
+2026-11,JP,Japan,11,株式会社ギークリー（GEEKLY）,Banking and Financial Services,283,217
+2026-11,JP,Japan,12,日総工産株式会社,Temporary Help Services,237,205
+2026-11,JP,Japan,13,株式会社ジャパンクリエイト,,268,205
+2026-11,JP,Japan,14,Specialized Group,"Technology, Information and Media, Information Services, and Software Development",316,181
+2026-11,JP,Japan,15,（株）グロップ,Outsourcing and Offshoring Consulting,181,181
+2026-11,MY,Malaysia,1,ACCA Careers,Accounting,547,475
+2026-11,MY,Malaysia,2,Hong Leong Bank Berhad,Financial Services,285,218
+2026-11,MY,Malaysia,3,AfterQuery,Software Development,215,214
+2026-11,MY,Malaysia,4,UOB,Banking,225,214
+2026-11,MY,Malaysia,5,RHB Banking Group,Financial Services,248,190
+2026-11,MY,Malaysia,6,Celestica,"Technology, Information and Internet",208,169
+2026-11,MY,Malaysia,7,Randstad Malaysia,Building Construction,208,168
+2026-11,MY,Malaysia,8,OCBC,Banking,177,166
+2026-11,MY,Malaysia,9,Deloitte,Business Consulting and Services,171,154
+2026-11,MY,Malaysia,10,DKSH,Business Consulting and Services,211,147
+2026-11,MY,Malaysia,11,Hilton,Hospitality,203,143
+2026-11,MY,Malaysia,12,Standard Chartered,Banking,141,129
+2026-11,MY,Malaysia,13,Infineon Technologies,"Semiconductor Manufacturing, Appliances, Electrical, and Electronics Manufacturing, and Computer Hardware Manufacturing",141,124
+2026-11,MY,Malaysia,14,Intel,Semiconductor Manufacturing,158,123
+2026-11,MY,Malaysia,15,Accenture Southeast Asia,Business Consulting and Services,128,122
+2026-11,EG,Egypt,1,PwC Egypt Technology and Innovation Centre (ETIC),Professional Services,968,443
+2026-11,EG,Egypt,2,PwC Brasil,Business Consulting and Services,504,432
+2026-11,EG,Egypt,3,Cactus Communications,"Software Development, Research Services, and Writing and Editing",239,228
+2026-11,EG,Egypt,4,TP,Outsourcing and Offshoring Consulting,186,180
+2026-11,EG,Egypt,5,Blue Arc Welds ME,Machinery Manufacturing,193,158
+2026-11,EG,Egypt,6,Xceed,Outsourcing and Offshoring Consulting,155,150
+2026-11,EG,Egypt,7,Fixed Solutions,Computer and Network Security,151,146
+2026-11,EG,Egypt,8,DEALS Group,International Trade and Development,140,138
+2026-11,EG,Egypt,9,ETISAL International Group,Outsourcing and Offshoring Consulting,140,126
+2026-11,EG,Egypt,10,The HR Game,IT Services and IT Consulting,125,117
+2026-11,EG,Egypt,11,Alorica,Outsourcing and Offshoring Consulting,109,109
+2026-11,EG,Egypt,12,Sira,Education,133,96
+2026-11,EG,Egypt,13,4level1,Education Administration Programs,90,82
+2026-11,EG,Egypt,14,Marriott International,Hospitality,404,80
+2026-11,EG,Egypt,15,Owlera,Artificial Intelligence,76,76
+2026-11,ID,Indonesia,1,Ruangguru for Business,E-learning,474,444
+2026-11,ID,Indonesia,2,Ruangguru,Education,355,355
+2026-11,ID,Indonesia,3,JAPFA,Food and Beverage Manufacturing,378,331
+2026-11,ID,Indonesia,4,PT HM Sampoerna Tbk.,Tobacco Manufacturing,195,192
+2026-11,ID,Indonesia,5,Nityo Infotech Indonesia,Mobile Computing Software Products,186,172
+2026-11,ID,Indonesia,6,EWOR,Education,176,158
+2026-11,ID,Indonesia,7,Amartha Financial,IT Services and IT Consulting,147,146
+2026-11,ID,Indonesia,8,Viction.id,Financial Services,195,145
+2026-11,ID,Indonesia,9,Entrepreneur Trust Digital | Entrust Digital,Information Technology & Services,173,141
+2026-11,ID,Indonesia,10,PT Astra International Tbk,Automation Machinery Manufacturing,122,122
+2026-11,ID,Indonesia,11,FIT HUB,Wellness and Fitness Services,122,120
+2026-11,ID,Indonesia,12,The Luxury Collection,Hospitality,117,112
+2026-11,ID,Indonesia,13,Diksha Technologies,IT Services and IT Consulting,117,108
+2026-11,ID,Indonesia,14,PT IDstar Cipta Teknologi (IDstar),IT Services and IT Consulting,131,106
+2026-11,ID,Indonesia,15,UniPin,"Technology, Information and Internet",122,103
+2026-11,ZA,South Africa,1,Fidelity Services Group,Security and Investigations,320,303
+2026-11,ZA,South Africa,2,Old Mutual South Africa,Financial Services,329,286
+2026-11,ZA,South Africa,3,TFG (The Foschini Group),Retail,250,249
+2026-11,ZA,South Africa,4,Momentum,Financial Services,217,213
+2026-11,ZA,South Africa,5,Mediclinic,Motor Vehicle Manufacturing,190,183
+2026-11,ZA,South Africa,6,Pepkor Lifestyle,Retail,193,161
+2026-11,ZA,South Africa,7,Eduvos,Higher Education,422,149
+2026-11,ZA,South Africa,8,Tsebo Solutions Group,Facilities Services,150,139
+2026-11,ZA,South Africa,9,Nedbank,Financial Services,153,138
+2026-11,ZA,South Africa,10,The Building Company,Wholesale Building Materials,156,127
+2026-11,ZA,South Africa,11,Sanlam,Financial Services,119,118
+2026-11,ZA,South Africa,12,SPARK Schools,Primary and Secondary Education,127,116
+2026-11,ZA,South Africa,13,Absa Group,Financial Services,117,114
+2026-11,ZA,South Africa,14,Smollan,Financial Services and Insurance,108,98
+2026-11,ZA,South Africa,15,Hollywoodbets,Gambling Facilities and Casinos,103,96
+2026-11,CL,Chile,1,Sodimac,Retail,1237,569
+2026-11,CL,Chile,2,BairesDev,IT Services and IT Consulting,853,531
+2026-11,CL,Chile,3,ATCOM Chile,Outsourcing and Offshoring Consulting,859,445
+2026-11,CL,Chile,4,Falabella,Retail,427,382
+2026-11,CL,Chile,5,ISEG CHILE,Security and Investigations,503,370
+2026-11,CL,Chile,6,Duoc UC,Higher Education,320,298
+2026-11,CL,Chile,7,R&Q Ingeniería,Civil Engineering,301,296
+2026-11,CL,Chile,8,Banco de Chile,"Banking, Investment Banking, and Financial Services",306,277
+2026-11,CL,Chile,9,Empresa Confidencial,Transportation Programs and Airlines and Aviation,296,269
+2026-11,CL,Chile,10,Cencosud,Retail,203,200
+2026-11,CL,Chile,11,Banco Bci,Banking,211,148
+2026-11,CL,Chile,12,CyD Ingeniería,"Engineering Services, Mining, and Construction",137,134
+2026-11,CL,Chile,13,Mercado Libre,"Transportation, Logistics, Supply Chain and Storage",141,134
+2026-11,CL,Chile,14,Fundacion Tierra de Esperanza,Civic and Social Organizations,139,117
+2026-11,CL,Chile,15,G4S,Security and Investigations,233,117
+2026-11,VN,Vietnam,1,VPBank,Banking,1089,803
+2026-11,VN,Vietnam,2,CNK Consulting Vietnam,Business Consulting and Services,661,285
+2026-11,VN,Vietnam,3,FPT Software,IT Services and IT Consulting,212,199
+2026-11,VN,Vietnam,4,AfterQuery,Software Development,146,146
+2026-11,VN,Vietnam,5,VINFAST,Industrial Machinery Manufacturing,167,145
+2026-11,VN,Vietnam,6,Tuyển Dụng 247,Information Services,166,111
+2026-11,VN,Vietnam,7,Amaris Consulting  | Part of Mantu,IT Services and IT Consulting,111,108
+2026-11,VN,Vietnam,8,Rixos Hotels,Hospitality,145,89
+2026-11,VN,Vietnam,9,Rise Data Labs,Software Development,88,85
+2026-11,VN,Vietnam,10,Concentrix,IT Services and IT Consulting,80,80
+2026-11,VN,Vietnam,11,Du học Nhật Bản Thanh Giang,Strategic Management Services,143,80
+2026-11,VN,Vietnam,12,Techcombank (TCB),Financial Services,81,74
+2026-11,VN,Vietnam,13,Saigon Co.op Career,Retail,78,73
+2026-11,VN,Vietnam,14,SeABank - Tuyển dụng,Banking,77,67
+2026-11,VN,Vietnam,15,VinSmart Future,IT Services and IT Consulting,69,67
+2026-11,AR,Argentina,1,AgileEngine,IT Services and IT Consulting,1003,796
+2026-11,AR,Argentina,2,Mercado Libre,"Transportation, Logistics, Supply Chain and Storage",235,215
+2026-11,AR,Argentina,3,EPAM Systems,"Software Development, IT Services and IT Consulting, and Technology, Information and Internet",675,155
+2026-11,AR,Argentina,4,BairesDev,IT Services and IT Consulting,165,146
+2026-11,AR,Argentina,5,Grupo Solvens,Advertising Services,151,141
+2026-11,AR,Argentina,6,EY,Professional Services,139,128
+2026-11,AR,Argentina,7,Verisure,Consumer Services,111,102
+2026-11,AR,Argentina,8,Adecco,Wholesale,117,97
+2026-11,AR,Argentina,9,Randstad Argentina,Retail Motor Vehicles,112,94
+2026-11,AR,Argentina,10,Formulated Automation,"Business Consulting and Services, Consumer Services, and Real Estate",102,92
+2026-11,AR,Argentina,11,Accenture Argentina,Business Consulting and Services,93,90
+2026-11,AR,Argentina,12,FullStack,"IT Services and IT Consulting, Computer and Network Security, and Information Services",81,81
+2026-11,AR,Argentina,13,Bluelight,Software Development,275,79
+2026-11,AR,Argentina,14,JPMorganChase,Financial Services,88,76
+2026-11,AR,Argentina,15,PwC Argentina,Business Consulting and Services,83,75
+2026-11,AT,Austria,1,SPAR Österreich,Retail,751,724
+2026-11,AT,Austria,2,Senior Quality - Jobplattform 45plus,Non-profit Organizations,853,668
+2026-11,AT,Austria,3,HOFER Österreich,Retail,525,524
+2026-11,AT,Austria,4,City of Vienna,Executive Offices,273,250
+2026-11,AT,Austria,5,AfterQuery,Software Development,200,199
+2026-11,AT,Austria,6,ÖBB,Truck Transportation,189,189
+2026-11,AT,Austria,7,Deloitte,Business Consulting and Services,163,142
+2026-11,AT,Austria,8,dm drogerie markt Österreich,Retail,149,138
+2026-11,AT,Austria,9,Österreichische Post AG,"Transportation, Logistics, Supply Chain and Storage",142,138
+2026-11,AT,Austria,10,IVM Technical Consultants,Business Consulting and Services,149,105
+2026-11,AT,Austria,11,European Investment Bank (EIB),Banking,104,103
+2026-11,AT,Austria,12,Österreichische Gesundheitskasse,"Public Health, Health and Human Services, and Hospitals and Health Care",107,100
+2026-11,AT,Austria,13,AGRANA Group,Food and Beverage Manufacturing,100,95
+2026-11,AT,Austria,14,FUSSL Modestraße,Retail,140,94
+2026-11,AT,Austria,15,Rise Data Labs,Software Development,91,89
+2026-11,TR,Türkiye,1,OSTİM OSB İstihdam Ofisi,Non-profit Organization Management,263,129
+2026-11,TR,Türkiye,2,Gizli,"Technology, Information and Media",118,113
+2026-11,TR,Türkiye,3,Cactus Communications,"Software Development, Research Services, and Writing and Editing",110,109
+2026-11,TR,Türkiye,4,Gizli Şirket,Telephone Call Centers,113,109
+2026-11,TR,Türkiye,5,Tein Technology,Software Development,123,106
+2026-11,TR,Türkiye,6,EWOR,Education,114,104
+2026-11,TR,Türkiye,7,MANGO,Retail Apparel and Fashion,126,96
+2026-11,TR,Türkiye,8,AfterQuery,Software Development,93,93
+2026-11,TR,Türkiye,9,Ronesans Endustri Tesisleri,Construction,91,89
+2026-11,TR,Türkiye,10,Rise Data Labs,Software Development,87,84
+2026-11,TR,Türkiye,11,Aselsan,Defense and Space Manufacturing,75,73
+2026-11,TR,Türkiye,12,Crossing Hurdles,Hospitals and Health Care and Medical Practices,79,69
+2026-11,TR,Türkiye,13,Hilton,Hospitality,109,67
+2026-11,TR,Türkiye,14,Atalay Yazılım,"Technology, Information and Internet",64,63
+2026-11,TR,Türkiye,15,Canonical,Software Development,58,58
+2026-11,CZ,Czechia,1,Albert Česká republika,Retail,264,248
+2026-11,CZ,Czechia,2,AfterQuery,Software Development,215,214
+2026-11,CZ,Czechia,3,Thermo Fisher Scientific,Pharmaceutical Manufacturing and Biotechnology Research,184,145
+2026-11,CZ,Czechia,4,Siemens,Automation Machinery Manufacturing,154,144
+2026-11,CZ,Czechia,5,ABB,Automation Machinery Manufacturing,430,126
+2026-11,CZ,Czechia,6,European Investment Bank (EIB),Banking,104,103
+2026-11,CZ,Czechia,7,PwC Czech Republic,Business Consulting and Services,107,101
+2026-11,CZ,Czechia,8,Deloitte,Business Consulting and Services,97,96
+2026-11,CZ,Czechia,9,CoolPeople Technology,IT Services and IT Consulting,91,91
+2026-11,CZ,Czechia,10,Rise Data Labs,Software Development,92,88
+2026-11,CZ,Czechia,11,Deutsche Börse Group,Financial Services,111,82
+2026-11,CZ,Czechia,12,"Tesco Stores CR, a.s.",Retail,1271,82
+2026-11,CZ,Czechia,13,Česká spořitelna,"Banking, Financial Services, and IT Services and IT Consulting",81,81
+2026-11,CZ,Czechia,14,UNIQA CZ,Financial Services,86,77
+2026-11,CZ,Czechia,15,AFRY,Civil Engineering,79,76
+2026-11,SA,Saudi Arabia,1,Kanz,IT Services and IT Consulting,283,279
+2026-11,SA,Saudi Arabia,2,Parsons Corporation,Civil Engineering,219,192
+2026-11,SA,Saudi Arabia,3,Qiddiya | القدية,IT Services and IT Consulting,197,188
+2026-11,SA,Saudi Arabia,4,PULSE MENA,Advertising Services,178,171
+2026-11,SA,Saudi Arabia,5,"KBR, Inc.","Defense and Space Manufacturing, Oil and Gas, and Civil Engineering",152,140
+2026-11,SA,Saudi Arabia,6,Confidential Government,Government Administration,121,117
+2026-11,SA,Saudi Arabia,7,AtkinsRéalis,Engineering Services,122,116
+2026-11,SA,Saudi Arabia,8,Confidentiel,Airlines and Aviation,121,115
+2026-11,SA,Saudi Arabia,9,Hilton,Hospitality,176,112
+2026-11,SA,Saudi Arabia,10,AgileGrid Solutions,Education,184,99
+2026-11,SA,Saudi Arabia,11,PulseMediaNL,Advertising Services,100,95
+2026-11,SA,Saudi Arabia,12,Confidential,"Retail, Retail Luxury Goods and Jewelry, and Retail Apparel and Fashion",89,87
+2026-11,SA,Saudi Arabia,13,De Art,Retail Art Dealers,80,80
+2026-11,SA,Saudi Arabia,14,WSP in the Middle East,Professional Services,79,79
+2026-11,SA,Saudi Arabia,15,Netrolynx AI,Biotechnology Research,119,77
+2026-11,DK,Denmark,1,Forsvaret,Armed Forces,754,720
+2026-11,DK,Denmark,2,Københavns Kommune,Government Administration,601,572
+2026-11,DK,Denmark,3,"Netto, Salling Group",Retail Groceries,596,388
+2026-11,DK,Denmark,4,"føtex, Salling Group",Retail Groceries,453,379
+2026-11,DK,Denmark,5,Novo Nordisk,Pharmaceutical Manufacturing,207,194
+2026-11,DK,Denmark,6,AfterQuery,Software Development,187,186
+2026-11,DK,Denmark,7,Vestas,Renewable Energy Semiconductor Manufacturing,198,181
+2026-11,DK,Denmark,8,"Bilka, Salling Group",Retail Groceries,190,174
+2026-11,DK,Denmark,9,Lidl Danmark,Retail,164,156
+2026-11,DK,Denmark,10,DTU - Technical University of Denmark,Research Services and Education Administration Programs,147,147
+2026-11,DK,Denmark,11,Politi,Law Enforcement,147,147
+2026-11,DK,Denmark,12,"Mave- og Tarmkirurgisk Afdeling, Regionshospital Nordjylland",Public Health,135,133
+2026-11,DK,Denmark,13,Aarhus Universitetshospital,"Government Administration, Hospitals and Health Care, and IT Services and IT Consulting",135,132
+2026-11,DK,Denmark,14,the LEGO Group,Manufacturing,129,129
+2026-11,DK,Denmark,15,Region Midtjylland,"Government Administration, Hospitals and Health Care, and IT Services and IT Consulting",124,124
+2026-11,PK,Pakistan,1,AfterQuery,Software Development,126,126
+2026-11,PK,Pakistan,2,pakcareers.pk,Consumer Services,127,125
+2026-11,PK,Pakistan,3,Smart Working,IT Services and IT Consulting,121,111
+2026-11,PK,Pakistan,4,ACCA Careers,Insurance,94,88
+2026-11,PK,Pakistan,5,Systems Limited,IT Services and IT Consulting,88,85
+2026-11,PK,Pakistan,6,ABS INTERNATIONAL,"Transportation, Logistics, Supply Chain and Storage",93,84
+2026-11,PK,Pakistan,7,Rise Data Labs,Software Development,87,84
+2026-11,PK,Pakistan,8,Zameen.com,"Real Estate, Banking, and Hotels and Motels",185,83
+2026-11,PK,Pakistan,9,Taraki,Business Consulting and Services,104,79
+2026-11,PK,Pakistan,10,JazzWorld,IT Services and IT Consulting,118,66
+2026-11,PK,Pakistan,11,Lasifa International,Travel Arrangements,66,66
+2026-11,PK,Pakistan,12,SolutionInn,Education,62,54
+2026-11,PK,Pakistan,13,Mashreq,Banking,47,45
+2026-11,PK,Pakistan,14,People Perfect,Business Consulting and Services,51,45
+2026-11,PK,Pakistan,15,TELUS Digital AI Community,IT Services and IT Consulting,56,45
+2026-11,IL,Israel,1,NVIDIA,Computer Hardware Manufacturing,392,341
+2026-11,IL,Israel,2,IAI - Israel Aerospace Industries,Defense and Space Manufacturing,294,272
+2026-11,IL,Israel,3,Elbit Systems Israel,Defense and Space Manufacturing,187,181
+2026-11,IL,Israel,4,מרטנס | Mertens – מקבוצת מלם תים,IT Services and IT Consulting,199,130
+2026-11,IL,Israel,5,Mobileye,Artificial Intelligence,128,127
+2026-11,IL,Israel,6,Google,"Information Services and Technology, Information and Internet",135,120
+2026-11,IL,Israel,7,Rafael Advanced Defense Systems,Defense and Space Manufacturing,117,111
+2026-11,IL,Israel,8,JobsSeek,"Defense and Space Manufacturing, Measuring and Control Instrument Manufacturing, and Aviation and Aerospace Component Manufacturing",125,105
+2026-11,IL,Israel,9,SQLink Group,Software Development,107,105
+2026-11,IL,Israel,10,Wink,Software Development,135,103
+2026-11,IL,Israel,11,Applied Materials - Israel,"Appliances, Electrical, and Electronics Manufacturing, Nanotechnology Research, and Semiconductor Manufacturing",112,94
+2026-11,IL,Israel,12,abra,Information Technology & Services,95,87
+2026-11,IL,Israel,13,Gotfriends,Software Development,157,76
+2026-11,IL,Israel,14,Palo Alto Networks,Computer and Network Security,77,76
+2026-11,IL,Israel,15,Experis Israel,Information Technology & Services,98,75
+2026-11,RO,Romania,1,Undelucram.ro,"Technology, Information and Internet, Software Development, and IT Services and IT Consulting",925,893
+2026-11,RO,Romania,2,NTT DATA Europe & Latam,IT Services and IT Consulting,426,396
+2026-11,RO,Romania,3,Luxoft,IT Services and IT Consulting,546,322
+2026-11,RO,Romania,4,AgileEngine,IT Services and IT Consulting,176,140
+2026-11,RO,Romania,5,AfterQuery,Software Development,139,138
+2026-11,RO,Romania,6,Siemens Energy,"Appliances, Electrical, and Electronics Manufacturing",139,134
+2026-11,RO,Romania,7,IBM,IT Services and IT Consulting,125,115
+2026-11,RO,Romania,8,Deloitte,Accounting,116,112
+2026-11,RO,Romania,9,European Investment Bank (EIB),Banking,104,103
+2026-11,RO,Romania,10,Rise Data Labs,Software Development,92,89
+2026-11,RO,Romania,11,GlobalLogic,Software Development,85,84
+2026-11,RO,Romania,12,AECOM,"Architecture and Planning, Civil Engineering, and Construction",110,81
+2026-11,RO,Romania,13,EWOR,Education,85,75
+2026-11,RO,Romania,14,PwC Egypt Technology and Innovation Centre (ETIC),Professional Services,73,69
+2026-11,RO,Romania,15,Cactus Communications,Software Development,65,64
+2026-11,TH,Thailand,1,Kanz,Printing Services,445,435
+2026-11,TH,Thailand,2,AfterQuery,Software Development,215,214
+2026-11,TH,Thailand,3,Sira,Education,206,197
+2026-11,TH,Thailand,4,Marriott International,Hospitality,182,175
+2026-11,TH,Thailand,5,Agoda,"Technology, Information and Internet",218,131
+2026-11,TH,Thailand,6,Hilton,Hospitality,136,111
+2026-11,TH,Thailand,7,UOB,Financial Services,138,109
+2026-11,TH,Thailand,8,Minor Hotels,Hospitality,117,108
+2026-11,TH,Thailand,9,Our Easy Game Tutoring LLC,Education,105,97
+2026-11,TH,Thailand,10,Canonical,Software Development,87,87
+2026-11,TH,Thailand,11,Rise Data Labs,Software Development,87,85
+2026-11,TH,Thailand,12,Anantara Hotels & Resorts,Hospitality,83,77
+2026-11,TH,Thailand,13,Cloudbeds,"Technology, Information and Internet",102,72
+2026-11,TH,Thailand,14,TikTok,"Technology, Information and Internet",64,60
+2026-11,TH,Thailand,15,Celestica,"Technology, Information and Internet",62,55

@@ -1,0 +1,42 @@
+month,country_code,country,postings,distinct_roles,companies,share_of_world_pct,salary_listed_pct,remote_in_title_or_location_pct,source_url
+2026-11,US,United States,3968390,2972290,150737,48.89,15.9,1.7,https://linkfetch.io/linkedin-job-statistics/united-states
+2026-11,DE,Germany,533498,349807,53627,6.57,4.2,0.7,https://linkfetch.io/linkedin-job-statistics/germany
+2026-11,GB,United Kingdom,407134,324227,36242,5.02,15.2,1.0,https://linkfetch.io/linkedin-job-statistics/united-kingdom
+2026-11,IN,India,391075,299515,78212,4.82,3.3,0.9,https://linkfetch.io/linkedin-job-statistics/india
+2026-11,FR,France,330675,265963,41915,4.07,17.7,0.3,https://linkfetch.io/linkedin-job-statistics/france
+2026-11,CA,Canada,275278,208783,24795,3.39,10.0,2.1,https://linkfetch.io/linkedin-job-statistics/canada
+2026-11,BR,Brazil,238477,200534,35249,2.94,6.8,1.9,https://linkfetch.io/linkedin-job-statistics/brazil
+2026-11,CN,China,173124,83565,10324,2.13,79.5,0.1,https://linkfetch.io/linkedin-job-statistics/china
+2026-11,NL,Netherlands,151930,120688,16907,1.87,10.8,0.4,https://linkfetch.io/linkedin-job-statistics/netherlands
+2026-11,AU,Australia,125912,100665,13155,1.55,5.7,2.3,https://linkfetch.io/linkedin-job-statistics/australia
+2026-11,ES,Spain,110998,93877,19540,1.37,6.9,1.5,https://linkfetch.io/linkedin-job-statistics/spain
+2026-11,IT,Italy,105212,92570,19521,1.3,20.7,0.5,https://linkfetch.io/linkedin-job-statistics/italy
+2026-11,MX,Mexico,89898,76074,11263,1.11,6.2,9.6,https://linkfetch.io/linkedin-job-statistics/mexico
+2026-11,PH,Philippines,71877,63112,7514,0.89,2.0,10.8,https://linkfetch.io/linkedin-job-statistics/philippines
+2026-11,AE,United Arab Emirates,65514,54775,18588,0.81,1.8,1.1,https://linkfetch.io/linkedin-job-statistics/united-arab-emirates
+2026-11,PL,Poland,53599,40992,6595,0.66,3.4,1.2,https://linkfetch.io/linkedin-job-statistics/poland
+2026-11,SE,Sweden,50488,44677,6583,0.62,0.6,0.3,https://linkfetch.io/linkedin-job-statistics/sweden
+2026-11,CO,Colombia,45005,38442,7254,0.55,8.8,5.9,https://linkfetch.io/linkedin-job-statistics/colombia
+2026-11,CH,Switzerland,43949,38177,8112,0.54,2.3,0.6,https://linkfetch.io/linkedin-job-statistics/switzerland
+2026-11,BE,Belgium,43375,37792,6876,0.53,6.6,0.6,https://linkfetch.io/linkedin-job-statistics/belgium
+2026-11,SG,Singapore,42535,37170,6937,0.52,4.0,0.7,https://linkfetch.io/linkedin-job-statistics/singapore
+2026-11,PT,Portugal,38293,32397,6696,0.47,3.8,2.1,https://linkfetch.io/linkedin-job-statistics/portugal
+2026-11,PE,Peru,37905,30569,5243,0.47,0.5,4.5,https://linkfetch.io/linkedin-job-statistics/peru
+2026-11,IE,Ireland,36414,30267,4552,0.45,10.6,3.7,https://linkfetch.io/linkedin-job-statistics/ireland
+2026-11,JP,Japan,33161,30020,3411,0.41,7.7,1.7,https://linkfetch.io/linkedin-job-statistics/japan
+2026-11,MY,Malaysia,31197,27910,6559,0.38,1.4,0.8,https://linkfetch.io/linkedin-job-statistics/malaysia
+2026-11,EG,Egypt,29888,26173,8040,0.37,1.1,1.5,https://linkfetch.io/linkedin-job-statistics/egypt
+2026-11,ID,Indonesia,29506,26106,7281,0.36,2.3,1.4,https://linkfetch.io/linkedin-job-statistics/indonesia
+2026-11,ZA,South Africa,26284,21461,5801,0.32,3.9,3.6,https://linkfetch.io/linkedin-job-statistics/south-africa
+2026-11,CL,Chile,25276,21518,4708,0.31,0.8,4.6,https://linkfetch.io/linkedin-job-statistics/chile
+2026-11,VN,Vietnam,24456,21566,5015,0.3,1.7,1.5,https://linkfetch.io/linkedin-job-statistics/vietnam
+2026-11,AR,Argentina,22544,18218,5850,0.28,2.2,5.1,https://linkfetch.io/linkedin-job-statistics/argentina
+2026-11,AT,Austria,22425,19433,3999,0.28,7.0,0.7,https://linkfetch.io/linkedin-job-statistics/austria
+2026-11,TR,Türkiye,21887,19812,9572,0.27,0.9,1.7,https://linkfetch.io/linkedin-job-statistics/turkiye
+2026-11,CZ,Czechia,21509,13045,3389,0.26,0.8,0.9,https://linkfetch.io/linkedin-job-statistics/czechia
+2026-11,SA,Saudi Arabia,19964,17792,6468,0.25,0.3,2.0,https://linkfetch.io/linkedin-job-statistics/saudi-arabia
+2026-11,DK,Denmark,19050,17499,3413,0.23,1.2,0.7,https://linkfetch.io/linkedin-job-statistics/denmark
+2026-11,PK,Pakistan,17142,15828,7603,0.21,1.4,2.8,https://linkfetch.io/linkedin-job-statistics/pakistan
+2026-11,IL,Israel,17035,15095,3863,0.21,3.7,0.6,https://linkfetch.io/linkedin-job-statistics/israel
+2026-11,RO,Romania,16270,14209,3190,0.2,1.5,2.3,https://linkfetch.io/linkedin-job-statistics/romania
+2026-11,TH,Thailand,15326,13743,4255,0.19,0.7,2.0,https://linkfetch.io/linkedin-job-statistics/thailand

@@ -1,0 +1,411 @@
+month,country_code,country,rank,city,postings,pct,base
+2026-11,US,United States,1,New York,86569,2.2,3968390
+2026-11,US,United States,2,Houston,44569,1.1,3968390
+2026-11,US,United States,3,Chicago,40761,1.0,3968390
+2026-11,US,United States,4,Dallas,39910,1.0,3968390
+2026-11,US,United States,5,Austin,38518,1.0,3968390
+2026-11,US,United States,6,Atlanta,35092,0.9,3968390
+2026-11,US,United States,7,Los Angeles,33947,0.9,3968390
+2026-11,US,United States,8,Boston,30030,0.8,3968390
+2026-11,US,United States,9,San Francisco,28548,0.7,3968390
+2026-11,US,United States,10,Charlotte,28052,0.7,3968390
+2026-11,DE,Germany,1,Berlin,33883,6.4,533498
+2026-11,DE,Germany,2,Hamburg,23498,4.4,533498
+2026-11,DE,Germany,3,Munich,22990,4.3,533498
+2026-11,DE,Germany,4,Cologne,10283,1.9,533498
+2026-11,DE,Germany,5,Düsseldorf,9083,1.7,533498
+2026-11,DE,Germany,6,Stuttgart,8674,1.6,533498
+2026-11,DE,Germany,7,Frankfurt am Main,8412,1.6,533498
+2026-11,DE,Germany,8,Frankfurt,7609,1.4,533498
+2026-11,DE,Germany,9,Hannover,6690,1.3,533498
+2026-11,DE,Germany,10,Bremen,5463,1.0,533498
+2026-11,GB,United Kingdom,1,London,56513,13.9,407134
+2026-11,GB,United Kingdom,2,London Area,35331,8.7,407134
+2026-11,GB,United Kingdom,3,Manchester,9133,2.2,407134
+2026-11,GB,United Kingdom,4,Birmingham,7663,1.9,407134
+2026-11,GB,United Kingdom,5,Leeds,6546,1.6,407134
+2026-11,GB,United Kingdom,6,England,6158,1.5,407134
+2026-11,GB,United Kingdom,7,Glasgow,6121,1.5,407134
+2026-11,GB,United Kingdom,8,Bristol,6053,1.5,407134
+2026-11,GB,United Kingdom,9,Greater London,5817,1.4,407134
+2026-11,GB,United Kingdom,10,Edinburgh,5209,1.3,407134
+2026-11,IN,India,1,Bengaluru,69632,17.8,391075
+2026-11,IN,India,2,Hyderabad,26492,6.8,391075
+2026-11,IN,India,3,Chennai,22505,5.8,391075
+2026-11,IN,India,4,Mumbai,21381,5.5,391075
+2026-11,IN,India,5,Gurugram,20167,5.2,391075
+2026-11,IN,India,6,Pune Division,14922,3.8,391075
+2026-11,IN,India,7,Noida,14546,3.7,391075
+2026-11,IN,India,8,Delhi,10972,2.8,391075
+2026-11,IN,India,9,Ahmedabad,7683,2.0,391075
+2026-11,IN,India,10,New Delhi,5691,1.5,391075
+2026-11,FR,France,1,Paris,40626,12.3,330675
+2026-11,FR,France,2,Lyon,8345,2.5,330675
+2026-11,FR,France,3,Toulouse,6969,2.1,330675
+2026-11,FR,France,4,Nantes,4023,1.2,330675
+2026-11,FR,France,5,Marseille,3957,1.2,330675
+2026-11,FR,France,6,Bordeaux,3405,1.0,330675
+2026-11,FR,France,7,Île-de-France,3285,1.0,330675
+2026-11,FR,France,8,Lille,3194,1.0,330675
+2026-11,FR,France,9,Strasbourg,2690,0.8,330675
+2026-11,FR,France,10,Issy-les-Moulineaux,2645,0.8,330675
+2026-11,CA,Canada,1,Toronto,30071,10.9,275278
+2026-11,CA,Canada,2,Montreal,24003,8.7,275278
+2026-11,CA,Canada,3,Calgary,10902,4.0,275278
+2026-11,CA,Canada,4,Vancouver,9348,3.4,275278
+2026-11,CA,Canada,5,Mississauga,7208,2.6,275278
+2026-11,CA,Canada,6,Edmonton,6646,2.4,275278
+2026-11,CA,Canada,7,Ottawa,6358,2.3,275278
+2026-11,CA,Canada,8,Québec,5243,1.9,275278
+2026-11,CA,Canada,9,Winnipeg,4868,1.8,275278
+2026-11,CA,Canada,10,Greater Toronto Area,2887,1.0,275278
+2026-11,BR,Brazil,1,São Paulo,39412,16.5,238477
+2026-11,BR,Brazil,2,Rio de Janeiro,6322,2.7,238477
+2026-11,BR,Brazil,3,Curitiba,5951,2.5,238477
+2026-11,BR,Brazil,4,Belo Horizonte,5425,2.3,238477
+2026-11,BR,Brazil,5,Campinas,4202,1.8,238477
+2026-11,BR,Brazil,6,Porto Alegre,3805,1.6,238477
+2026-11,BR,Brazil,7,Brasília,3706,1.6,238477
+2026-11,BR,Brazil,8,Fortaleza,3704,1.6,238477
+2026-11,BR,Brazil,9,Recife,2626,1.1,238477
+2026-11,BR,Brazil,10,Goiânia,2621,1.1,238477
+2026-11,CN,China,1,Shanghai,44253,25.6,173124
+2026-11,CN,China,2,Beijing,18835,10.9,173124
+2026-11,CN,China,3,Shenzhen,14932,8.6,173124
+2026-11,CN,China,4,Guangzhou,9014,5.2,173124
+2026-11,CN,China,5,Suzhou,8029,4.6,173124
+2026-11,CN,China,6,Hangzhou,6432,3.7,173124
+2026-11,CN,China,7,Nanjing,5665,3.3,173124
+2026-11,CN,China,8,Wuhan,4761,2.8,173124
+2026-11,CN,China,9,Chengdu,4611,2.7,173124
+2026-11,CN,China,10,Tianjin,3000,1.7,173124
+2026-11,NL,Netherlands,1,Amsterdam,17775,11.7,151930
+2026-11,NL,Netherlands,2,Rotterdam,8803,5.8,151930
+2026-11,NL,Netherlands,3,Utrecht,8230,5.4,151930
+2026-11,NL,Netherlands,4,The Hague,5433,3.6,151930
+2026-11,NL,Netherlands,5,Eindhoven,4578,3.0,151930
+2026-11,NL,Netherlands,6,Zwolle,2396,1.6,151930
+2026-11,NL,Netherlands,7,Groningen,2325,1.5,151930
+2026-11,NL,Netherlands,8,Arnhem,2188,1.4,151930
+2026-11,NL,Netherlands,9,Amersfoort,2144,1.4,151930
+2026-11,NL,Netherlands,10,Tilburg,1850,1.2,151930
+2026-11,AU,Australia,1,Sydney,19016,15.1,125912
+2026-11,AU,Australia,2,Melbourne,14002,11.1,125912
+2026-11,AU,Australia,3,Brisbane,7586,6.0,125912
+2026-11,AU,Australia,4,Perth,5780,4.6,125912
+2026-11,AU,Australia,5,Adelaide,4108,3.3,125912
+2026-11,AU,Australia,6,Canberra,3666,2.9,125912
+2026-11,AU,Australia,7,Hobart,1583,1.3,125912
+2026-11,AU,Australia,8,Darwin,1203,1.0,125912
+2026-11,AU,Australia,9,New South Wales,1092,0.9,125912
+2026-11,AU,Australia,10,Victoria,898,0.7,125912
+2026-11,ES,Spain,1,Madrid,23943,21.6,110998
+2026-11,ES,Spain,2,Barcelona,16506,14.9,110998
+2026-11,ES,Spain,3,Zaragoza,2695,2.4,110998
+2026-11,ES,Spain,4,Valencia,2552,2.3,110998
+2026-11,ES,Spain,5,Seville,1991,1.8,110998
+2026-11,ES,Spain,6,Málaga,1728,1.6,110998
+2026-11,ES,Spain,7,Bilbao,917,0.8,110998
+2026-11,ES,Spain,8,Sant Cugat del Vallès,834,0.8,110998
+2026-11,ES,Spain,9,Granada,814,0.7,110998
+2026-11,ES,Spain,10,Alcobendas,771,0.7,110998
+2026-11,IT,Italy,1,Milan,15604,14.8,105212
+2026-11,IT,Italy,2,Rome,7351,7.0,105212
+2026-11,IT,Italy,3,Turin,2595,2.5,105212
+2026-11,IT,Italy,4,Bologna,2004,1.9,105212
+2026-11,IT,Italy,5,Florence,1599,1.5,105212
+2026-11,IT,Italy,6,Naples,1215,1.2,105212
+2026-11,IT,Italy,7,Genoa,1160,1.1,105212
+2026-11,IT,Italy,8,Padua,980,0.9,105212
+2026-11,IT,Italy,9,Verona,952,0.9,105212
+2026-11,IT,Italy,10,Vicenza,917,0.9,105212
+2026-11,MX,Mexico,1,Mexico City,8552,9.5,89898
+2026-11,MX,Mexico,2,Guadalajara,3458,3.8,89898
+2026-11,MX,Mexico,3,Monterrey,3149,3.5,89898
+2026-11,MX,Mexico,4,Puebla,2829,3.1,89898
+2026-11,MX,Mexico,5,Chihuahua,2239,2.5,89898
+2026-11,MX,Mexico,6,Querétaro,2160,2.4,89898
+2026-11,MX,Mexico,7,Netzahualcóyotl,2136,2.4,89898
+2026-11,MX,Mexico,8,Veracruz,1999,2.2,89898
+2026-11,MX,Mexico,9,Santiago Mexquititlán,1887,2.1,89898
+2026-11,MX,Mexico,10,Zona Centro,1744,1.9,89898
+2026-11,PH,Philippines,1,Makati,7294,10.1,71877
+2026-11,PH,Philippines,2,Taguig,6929,9.6,71877
+2026-11,PH,Philippines,3,Quezon City,5267,7.3,71877
+2026-11,PH,Philippines,4,Pasig,3991,5.6,71877
+2026-11,PH,Philippines,5,Cebu,3792,5.3,71877
+2026-11,PH,Philippines,6,Manila,3693,5.1,71877
+2026-11,PH,Philippines,7,Mandaluyong,2660,3.7,71877
+2026-11,PH,Philippines,8,National Capital Region,1261,1.8,71877
+2026-11,PH,Philippines,9,Muntinlupa City,1161,1.6,71877
+2026-11,PH,Philippines,10,Davao,1109,1.5,71877
+2026-11,AE,United Arab Emirates,1,Dubai,36414,55.6,65514
+2026-11,AE,United Arab Emirates,2,Abu Dhabi Emirate,7726,11.8,65514
+2026-11,AE,United Arab Emirates,3,Abu Dhabi,7710,11.8,65514
+2026-11,AE,United Arab Emirates,4,Sharjah,2243,3.4,65514
+2026-11,AE,United Arab Emirates,5,Sharjah Emirate,1590,2.4,65514
+2026-11,AE,United Arab Emirates,6,Ajman,466,0.7,65514
+2026-11,AE,United Arab Emirates,7,Al Ain,416,0.6,65514
+2026-11,AE,United Arab Emirates,8,Ras Al Khaimah,415,0.6,65514
+2026-11,AE,United Arab Emirates,9,Ras al-Khaimah,370,0.6,65514
+2026-11,AE,United Arab Emirates,10,Ajman Emirate,298,0.5,65514
+2026-11,PL,Poland,1,Warsaw,12966,24.2,53599
+2026-11,PL,Poland,2,Cracow,5420,10.1,53599
+2026-11,PL,Poland,3,Wrocław,2977,5.6,53599
+2026-11,PL,Poland,4,Gdańsk,2055,3.8,53599
+2026-11,PL,Poland,5,Poznań,1895,3.5,53599
+2026-11,PL,Poland,6,Łódź,1779,3.3,53599
+2026-11,PL,Poland,7,Katowice,1773,3.3,53599
+2026-11,PL,Poland,8,Szczecin,1268,2.4,53599
+2026-11,PL,Poland,9,Rzeszów,928,1.7,53599
+2026-11,PL,Poland,10,Bydgoszcz,887,1.7,53599
+2026-11,SE,Sweden,1,Stockholm,10599,21.0,50488
+2026-11,SE,Sweden,2,Gothenburg,5150,10.2,50488
+2026-11,SE,Sweden,3,Malmo,1933,3.8,50488
+2026-11,SE,Sweden,4,Uppsala,1413,2.8,50488
+2026-11,SE,Sweden,5,Linköping,1178,2.3,50488
+2026-11,SE,Sweden,6,Solna,1168,2.3,50488
+2026-11,SE,Sweden,7,Lund,940,1.9,50488
+2026-11,SE,Sweden,8,Västerås,767,1.5,50488
+2026-11,SE,Sweden,9,Jönköping,733,1.5,50488
+2026-11,SE,Sweden,10,Umeå,712,1.4,50488
+2026-11,CO,Colombia,1,Bogota,15744,35.0,45005
+2026-11,CO,Colombia,2,Medellín,3954,8.8,45005
+2026-11,CO,Colombia,3,Cali,2268,5.0,45005
+2026-11,CO,Colombia,4,Barranquilla,1222,2.7,45005
+2026-11,CO,Colombia,5,Bucaramanga,749,1.7,45005
+2026-11,CO,Colombia,6,Cartagena,647,1.4,45005
+2026-11,CO,Colombia,7,Bogotá,635,1.4,45005
+2026-11,CO,Colombia,8,Antioquia,568,1.3,45005
+2026-11,CO,Colombia,9,Pereira,535,1.2,45005
+2026-11,CO,Colombia,10,Funza,374,0.8,45005
+2026-11,CH,Switzerland,1,Zurich,7381,16.8,43949
+2026-11,CH,Switzerland,2,Geneva,2424,5.5,43949
+2026-11,CH,Switzerland,3,Basel,1931,4.4,43949
+2026-11,CH,Switzerland,4,Bern,1924,4.4,43949
+2026-11,CH,Switzerland,5,Lausanne,1251,2.8,43949
+2026-11,CH,Switzerland,6,Lucerne,856,1.9,43949
+2026-11,CH,Switzerland,7,Berne,731,1.7,43949
+2026-11,CH,Switzerland,8,Zug,639,1.5,43949
+2026-11,CH,Switzerland,9,St Gallen,625,1.4,43949
+2026-11,CH,Switzerland,10,Winterthur,566,1.3,43949
+2026-11,BE,Belgium,1,Brussels,6754,15.6,43375
+2026-11,BE,Belgium,2,Antwerp,3519,8.1,43375
+2026-11,BE,Belgium,3,Ghent,1733,4.0,43375
+2026-11,BE,Belgium,4,Leuven,914,2.1,43375
+2026-11,BE,Belgium,5,Flemish Region,781,1.8,43375
+2026-11,BE,Belgium,6,Zaventem,748,1.7,43375
+2026-11,BE,Belgium,7,Brussels Region,729,1.7,43375
+2026-11,BE,Belgium,8,Liège,716,1.7,43375
+2026-11,BE,Belgium,9,Mechelen,662,1.5,43375
+2026-11,BE,Belgium,10,Diegem,621,1.4,43375
+2026-11,SG,Singapore,1,Singapore,31447,73.9,42535
+2026-11,SG,Singapore,2,Singapore River,195,0.5,42535
+2026-11,SG,Singapore,3,Tuas,158,0.4,42535
+2026-11,SG,Singapore,4,Changi,117,0.3,42535
+2026-11,SG,Singapore,5,Tampines,114,0.3,42535
+2026-11,SG,Singapore,6,Jurong East,102,0.2,42535
+2026-11,SG,Singapore,7,Jurong West,64,0.2,42535
+2026-11,SG,Singapore,8,Yishun,60,0.1,42535
+2026-11,SG,Singapore,9,East Region,57,0.1,42535
+2026-11,SG,Singapore,10,Bedok,48,0.1,42535
+2026-11,PT,Portugal,1,Lisbon,10713,28.0,38293
+2026-11,PT,Portugal,2,Porto,4585,12.0,38293
+2026-11,PT,Portugal,3,Lisboa,3077,8.0,38293
+2026-11,PT,Portugal,4,Braga,853,2.2,38293
+2026-11,PT,Portugal,5,Aveiro,597,1.6,38293
+2026-11,PT,Portugal,6,Faro,566,1.5,38293
+2026-11,PT,Portugal,7,Oeiras,537,1.4,38293
+2026-11,PT,Portugal,8,Coimbra,482,1.3,38293
+2026-11,PT,Portugal,9,Leiria,477,1.2,38293
+2026-11,PT,Portugal,10,Setúbal,456,1.2,38293
+2026-11,PE,Peru,1,Lima,11161,29.4,37905
+2026-11,PE,Peru,2,San Isidro,1791,4.7,37905
+2026-11,PE,Peru,3,Ate,1546,4.1,37905
+2026-11,PE,Peru,4,Santiago de Surco,1439,3.8,37905
+2026-11,PE,Peru,5,Arequipa,1101,2.9,37905
+2026-11,PE,Peru,6,Trujillo,831,2.2,37905
+2026-11,PE,Peru,7,Callao,816,2.2,37905
+2026-11,PE,Peru,8,Santa Anita,809,2.1,37905
+2026-11,PE,Peru,9,Miraflores,691,1.8,37905
+2026-11,PE,Peru,10,San Juan de Lurigancho,661,1.7,37905
+2026-11,IE,Ireland,1,Dublin,16102,44.2,36414
+2026-11,IE,Ireland,2,Cork,2508,6.9,36414
+2026-11,IE,Ireland,3,Limerick,1172,3.2,36414
+2026-11,IE,Ireland,4,Galway,1123,3.1,36414
+2026-11,IE,Ireland,5,County Dublin,709,1.9,36414
+2026-11,IE,Ireland,6,Hospital,363,1.0,36414
+2026-11,IE,Ireland,7,Kildare,351,1.0,36414
+2026-11,IE,Ireland,8,Kilkenny,293,0.8,36414
+2026-11,IE,Ireland,9,Naas,279,0.8,36414
+2026-11,IE,Ireland,10,Dundalk,253,0.7,36414
+2026-11,JP,Japan,1,Tokyo,18623,56.2,33161
+2026-11,JP,Japan,2,Osaka,1456,4.4,33161
+2026-11,JP,Japan,3,Kyoto,1061,3.2,33161
+2026-11,JP,Japan,4,Kanagawa,647,2.0,33161
+2026-11,JP,Japan,5,Nagoya,467,1.4,33161
+2026-11,JP,Japan,6,Fukuoka,443,1.3,33161
+2026-11,JP,Japan,7,Minato,428,1.3,33161
+2026-11,JP,Japan,8,Chiyoda,414,1.2,33161
+2026-11,JP,Japan,9,Yokohama,399,1.2,33161
+2026-11,JP,Japan,10,Usa,353,1.1,33161
+2026-11,MY,Malaysia,1,Kuala Lumpur,5758,18.5,31197
+2026-11,MY,Malaysia,2,Petaling Jaya,2973,9.5,31197
+2026-11,MY,Malaysia,3,Federal Territory of Kuala Lumpur,2434,7.8,31197
+2026-11,MY,Malaysia,4,WP. Kuala Lumpur,2149,6.9,31197
+2026-11,MY,Malaysia,5,Penang,1096,3.5,31197
+2026-11,MY,Malaysia,6,Selangor,932,3.0,31197
+2026-11,MY,Malaysia,7,Shah Alam,916,2.9,31197
+2026-11,MY,Malaysia,8,Subang Jaya,605,1.9,31197
+2026-11,MY,Malaysia,9,Bayan Lepas,598,1.9,31197
+2026-11,MY,Malaysia,10,Taman Pulau Pinang,455,1.5,31197
+2026-11,EG,Egypt,1,Cairo,14285,47.8,29888
+2026-11,EG,Egypt,2,New Cairo,2223,7.4,29888
+2026-11,EG,Egypt,3,Giza,1939,6.5,29888
+2026-11,EG,Egypt,4,Qesm El Maadi,1333,4.5,29888
+2026-11,EG,Egypt,5,Alexandria,1264,4.2,29888
+2026-11,EG,Egypt,6,Heliopolis,617,2.1,29888
+2026-11,EG,Egypt,7,6th of October,519,1.7,29888
+2026-11,EG,Egypt,8,Qesm El Sheikh Zaid,308,1.0,29888
+2026-11,EG,Egypt,9,10th of Ramadan,299,1.0,29888
+2026-11,EG,Egypt,10,Qesm 2nd 6 October,285,1.0,29888
+2026-11,ID,Indonesia,1,Jakarta,9133,31.0,29506
+2026-11,ID,Indonesia,2,Tangerang,1233,4.2,29506
+2026-11,ID,Indonesia,3,Bandung,741,2.5,29506
+2026-11,ID,Indonesia,4,Bali,704,2.4,29506
+2026-11,ID,Indonesia,5,Surabaya,600,2.0,29506
+2026-11,ID,Indonesia,6,South Jakarta,517,1.8,29506
+2026-11,ID,Indonesia,7,Gambir,498,1.7,29506
+2026-11,ID,Indonesia,8,Central Java,466,1.6,29506
+2026-11,ID,Indonesia,9,Batam,407,1.4,29506
+2026-11,ID,Indonesia,10,Yogyakarta,387,1.3,29506
+2026-11,ZA,South Africa,1,Cape Town,2920,11.1,26284
+2026-11,ZA,South Africa,2,Johannesburg,2533,9.6,26284
+2026-11,ZA,South Africa,3,City of Cape Town,1522,5.8,26284
+2026-11,ZA,South Africa,4,Durban,1106,4.2,26284
+2026-11,ZA,South Africa,5,Pretoria,1009,3.8,26284
+2026-11,ZA,South Africa,6,City of Johannesburg,860,3.3,26284
+2026-11,ZA,South Africa,7,Gauteng,716,2.7,26284
+2026-11,ZA,South Africa,8,Sandton,638,2.4,26284
+2026-11,ZA,South Africa,9,Midrand,572,2.2,26284
+2026-11,ZA,South Africa,10,Western Cape,570,2.2,26284
+2026-11,CL,Chile,1,Santiago,6963,27.5,25276
+2026-11,CL,Chile,2,Las Condes,1648,6.5,25276
+2026-11,CL,Chile,3,Santiago Metropolitan Region,1455,5.8,25276
+2026-11,CL,Chile,4,Antofagasta,1148,4.5,25276
+2026-11,CL,Chile,5,Valparaíso,695,2.7,25276
+2026-11,CL,Chile,6,Providencia,646,2.6,25276
+2026-11,CL,Chile,7,Concepcion,445,1.8,25276
+2026-11,CL,Chile,8,Quilicura,443,1.8,25276
+2026-11,CL,Chile,9,Calama,409,1.6,25276
+2026-11,CL,Chile,10,Huechuraba,386,1.5,25276
+2026-11,VN,Vietnam,1,Ho Chi Minh City,9313,38.1,24456
+2026-11,VN,Vietnam,2,Hanoi,3690,15.1,24456
+2026-11,VN,Vietnam,3,Phường Chí Minh,364,1.5,24456
+2026-11,VN,Vietnam,4,Phú Quoc,216,0.9,24456
+2026-11,VN,Vietnam,5,District 1,205,0.8,24456
+2026-11,VN,Vietnam,6,Đà Nang,200,0.8,24456
+2026-11,VN,Vietnam,7,Củ Chi,192,0.8,24456
+2026-11,VN,Vietnam,8,Bac Ninh,189,0.8,24456
+2026-11,VN,Vietnam,9,Gò Công,147,0.6,24456
+2026-11,VN,Vietnam,10,Dong Nai,127,0.5,24456
+2026-11,AR,Argentina,1,Buenos Aires,3204,14.2,22544
+2026-11,AR,Argentina,2,Buenos Aires Province,1507,6.7,22544
+2026-11,AR,Argentina,3,Cordoba,790,3.5,22544
+2026-11,AR,Argentina,4,Rosario,603,2.7,22544
+2026-11,AR,Argentina,5,Mendoza,362,1.6,22544
+2026-11,AR,Argentina,6,Vicente López,337,1.5,22544
+2026-11,AR,Argentina,7,Mar del Plata,333,1.5,22544
+2026-11,AR,Argentina,8,Neuquén,306,1.4,22544
+2026-11,AR,Argentina,9,Saavedra,241,1.1,22544
+2026-11,AR,Argentina,10,La Plata,202,0.9,22544
+2026-11,AT,Austria,1,Vienna,6751,30.1,22425
+2026-11,AT,Austria,2,Linz,1288,5.7,22425
+2026-11,AT,Austria,3,Graz,918,4.1,22425
+2026-11,AT,Austria,4,Salzburg,818,3.6,22425
+2026-11,AT,Austria,5,Innsbruck,599,2.7,22425
+2026-11,AT,Austria,6,Wels,276,1.2,22425
+2026-11,AT,Austria,7,Klagenfurt,250,1.1,22425
+2026-11,AT,Austria,8,Villach,219,1.0,22425
+2026-11,AT,Austria,9,Innere Stadt,198,0.9,22425
+2026-11,AT,Austria,10,Dornbirn,195,0.9,22425
+2026-11,TR,Türkiye,1,Istanbul,6243,28.5,21887
+2026-11,TR,Türkiye,2,Ankara,1922,8.8,21887
+2026-11,TR,Türkiye,3,İzmir,771,3.5,21887
+2026-11,TR,Türkiye,4,Sisli,388,1.8,21887
+2026-11,TR,Türkiye,5,Bursa,344,1.6,21887
+2026-11,TR,Türkiye,6,Antalya,326,1.5,21887
+2026-11,TR,Türkiye,7,Gebze,298,1.4,21887
+2026-11,TR,Türkiye,8,Ümraniye,295,1.3,21887
+2026-11,TR,Türkiye,9,Atasehir,232,1.1,21887
+2026-11,TR,Türkiye,10,Kadikoy,210,1.0,21887
+2026-11,CZ,Czechia,1,Prague,6941,32.3,21509
+2026-11,CZ,Czechia,2,Brno,1670,7.8,21509
+2026-11,CZ,Czechia,3,Pardubice,552,2.6,21509
+2026-11,CZ,Czechia,4,Ostrava,512,2.4,21509
+2026-11,CZ,Czechia,5,Smíchov,366,1.7,21509
+2026-11,CZ,Czechia,6,Hradec Králové,345,1.6,21509
+2026-11,CZ,Czechia,7,Olomouc,303,1.4,21509
+2026-11,CZ,Czechia,8,Modřice,293,1.4,21509
+2026-11,CZ,Czechia,9,Praha - východ,279,1.3,21509
+2026-11,CZ,Czechia,10,Pilsen,274,1.3,21509
+2026-11,SA,Saudi Arabia,1,Riyadh,9976,50.0,19964
+2026-11,SA,Saudi Arabia,2,Jeddah,1483,7.4,19964
+2026-11,SA,Saudi Arabia,3,Dammam,1039,5.2,19964
+2026-11,SA,Saudi Arabia,4,Jiddah,917,4.6,19964
+2026-11,SA,Saudi Arabia,5,Al Khobar,662,3.3,19964
+2026-11,SA,Saudi Arabia,6,Mecca,258,1.3,19964
+2026-11,SA,Saudi Arabia,7,Jubail,244,1.2,19964
+2026-11,SA,Saudi Arabia,8,Medina,194,1.0,19964
+2026-11,SA,Saudi Arabia,9,Eastern,149,0.7,19964
+2026-11,SA,Saudi Arabia,10,Dhahran,134,0.7,19964
+2026-11,DK,Denmark,1,Copenhagen,4518,23.7,19050
+2026-11,DK,Denmark,2,Aarhus,1258,6.6,19050
+2026-11,DK,Denmark,3,Copenhagen Municipality,1121,5.9,19050
+2026-11,DK,Denmark,4,Aalborg,398,2.1,19050
+2026-11,DK,Denmark,5,Odense,355,1.9,19050
+2026-11,DK,Denmark,6,Kongens Lyngby,318,1.7,19050
+2026-11,DK,Denmark,7,Kolding,311,1.6,19050
+2026-11,DK,Denmark,8,Capital Region of Denmark,267,1.4,19050
+2026-11,DK,Denmark,9,Central Denmark Region,249,1.3,19050
+2026-11,DK,Denmark,10,Herning,227,1.2,19050
+2026-11,PK,Pakistan,1,Lahore,5322,31.0,17142
+2026-11,PK,Pakistan,2,Karāchi,2404,14.0,17142
+2026-11,PK,Pakistan,3,Islamabad,1813,10.6,17142
+2026-11,PK,Pakistan,4,Karachi Division,1520,8.9,17142
+2026-11,PK,Pakistan,5,Rawalpindi,703,4.1,17142
+2026-11,PK,Pakistan,6,Islāmābād,666,3.9,17142
+2026-11,PK,Pakistan,7,Lahore District,398,2.3,17142
+2026-11,PK,Pakistan,8,Faisalabad,357,2.1,17142
+2026-11,PK,Pakistan,9,Multan,187,1.1,17142
+2026-11,PK,Pakistan,10,Punjab,173,1.0,17142
+2026-11,IL,Israel,1,Tel Aviv-Yafo,2833,16.6,17035
+2026-11,IL,Israel,2,Tel Aviv District,1809,10.6,17035
+2026-11,IL,Israel,3,Center District,1488,8.7,17035
+2026-11,IL,Israel,4,Petah Tikva,702,4.1,17035
+2026-11,IL,Israel,5,Herzliya,617,3.6,17035
+2026-11,IL,Israel,6,Ramat Gan,599,3.5,17035
+2026-11,IL,Israel,7,Marseille,508,3.0,17035
+2026-11,IL,Israel,8,Raanana,383,2.2,17035
+2026-11,IL,Israel,9,Haifa,366,2.1,17035
+2026-11,IL,Israel,10,Yokneam Ilit,289,1.7,17035
+2026-11,RO,Romania,1,Bucharest,6533,40.2,16270
+2026-11,RO,Romania,2,Cluj-Napoca,946,5.8,16270
+2026-11,RO,Romania,3,Iaşi,547,3.4,16270
+2026-11,RO,Romania,4,Braşov,463,2.8,16270
+2026-11,RO,Romania,5,Timişoara,368,2.3,16270
+2026-11,RO,Romania,6,Ilfov,359,2.2,16270
+2026-11,RO,Romania,7,Sector 6,301,1.9,16270
+2026-11,RO,Romania,8,Sibiu,255,1.6,16270
+2026-11,RO,Romania,9,Constanţa,136,0.8,16270
+2026-11,RO,Romania,10,Oradea,129,0.8,16270
+2026-11,TH,Thailand,1,Bangkok,5191,33.9,15326
+2026-11,TH,Thailand,2,Beirut,1898,12.4,15326
+2026-11,TH,Thailand,3,Bangkok City,1208,7.9,15326
+2026-11,TH,Thailand,4,Beirut Governorate,500,3.3,15326
+2026-11,TH,Thailand,5,Phuket,379,2.5,15326
+2026-11,TH,Thailand,6,Chon Buri,254,1.7,15326
+2026-11,TH,Thailand,7,Samut Prakan,223,1.5,15326
+2026-11,TH,Thailand,8,Rayong,203,1.3,15326
+2026-11,TH,Thailand,9,Non Sung,142,0.9,15326
+2026-11,TH,Thailand,10,Pathum Thani,113,0.7,15326
