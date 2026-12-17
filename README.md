@@ -10,7 +10,7 @@ Most public LinkedIn jobs datasets date from 2023 or 2024. This one is recent, a
 |---|---|---|
 | `data/linkedin_jobs_sample.csv` | 10,000 | One row per job posting |
 | `data/country_summary.csv` | 41 | Postings, distinct roles, companies, share of postings with a salary |
-| `data/country_salaries.csv` | 53 | 25th percentile, median and 75th percentile of listed pay, by country, currency and period |
+| `data/country_salaries.csv` | 51 | 25th percentile, median and 75th percentile of listed pay, by country, currency and period |
 | `data/country_top_companies.csv` | 615 | Top 15 hiring companies per country |
 | `data/country_top_industries.csv` | 410 | Top 10 industries per country |
 | `data/country_top_cities.csv` | 410 | Top 10 cities per country |
@@ -52,6 +52,10 @@ Full descriptions are left out on purpose: they are the employers' text and can 
 - Compare which technologies are asked for together
 - Normalize messy job titles, or classify them into job families
 - Compare pay transparency between countries
+
+## Corrections
+
+- **18 December 2026:** some salary currencies were labelled wrong and are now fixed. Chinese pay was marked JPY instead of CNY, and Brazilian, Mexican and New Zealand pay in local currency was marked USD. The amounts did not change. 193 of the 10,000 sample rows and the Brazil, China, Mexico, Philippines and United States rows of `country_salaries.csv` are affected. If you downloaded the files before this date, download them again.
 
 ## Licence
 
